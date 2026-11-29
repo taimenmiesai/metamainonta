@@ -75,7 +75,11 @@
         "instagram": "ads/2026-11-29-liitannaiset/instagram-1080x1350.png",
         "story": "ads/2026-11-29-liitannaiset/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1N04Y9dZSB0kENyMgwGBi7kSo_D0ACn26/view",
+        "instagram": "https://drive.google.com/file/d/1N2HhQDMPsMT0YX9TZBNtpdV8cYfsEQ5a/view",
+        "story": "https://drive.google.com/file/d/1UspLWds5I1KwujEBUZBxLrAk6bAZGSFU/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
