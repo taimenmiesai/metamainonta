@@ -1,0 +1,62 @@
+name: Renderöi mainokset ja julkaise sivu
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Renderöi kaikki kuvat uudelleen"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: render-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Asenna Playwright
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Lataa WordPress-kuvat ja renderöi mainoskuvat
+        run: node scripts/render.cjs ${{ inputs.force && '--force' || '' }}
+      - name: Tallenna kuvat repoon
+        run: |
+          git config user.name "metamainonta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ads assets
+          if git diff --cached --quiet; then echo "Ei uusia kuvia."; exit 0; fi
+          git commit -m "Renderöi mainoskuvat [skip ci]"
+          git push
+
+  deploy:
+    needs: render
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

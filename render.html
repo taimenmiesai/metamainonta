@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fi"><head><meta charset="utf-8"><title>Mainoskuvan renderöinti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/creative.css">
+<style>html,body{margin:0;padding:0;background:#fff}</style></head>
+<body><div id="out"></div>
+<script src="assets/creative.js"></script>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const data = await (await fetch('data/series.json', { cache: 'no-store' })).json();
+  const s = data.series.find((x) => x.id === q.get('id'));
+  if (q.get('remote') === '1') s.image._localOk = false;
+  document.getElementById('out').innerHTML = MetaCreative.creative(s, q.get('f'), data.brand);
+  await document.fonts.ready;
+  await Promise.all([...document.images].map((i) => i.complete ? 0 : new Promise((r) => { i.addEventListener("load", r); i.addEventListener("error", r); })));
+  document.body.dataset.ready = '1';
+})();
+</script></body></html>

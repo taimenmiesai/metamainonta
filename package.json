@@ -1,0 +1,7 @@
+{
+  "name": "metamainonta",
+  "private": true,
+  "description": "Meta-mainonnan simulaatio LohiAI-sivuston sisällöistä",
+  "scripts": { "render": "node scripts/render.cjs" },
+  "devDependencies": { "playwright": "1.49.1" }
+}

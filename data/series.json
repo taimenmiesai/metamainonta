@@ -1,0 +1,68 @@
+{
+  "brand": {
+    "name": "LohiAI",
+    "handle": "lohiai",
+    "site": "https://lohiai.wordpress.com/",
+    "domain": "lohiai.wordpress.com",
+    "avatar": {
+      "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/footer-hahmo-ai.jpg",
+      "local": "assets/avatar.jpg"
+    }
+  },
+  "series": [
+    {
+      "id": "2026-11-29-automaatiot",
+      "created_at": "2026-11-29T07:00:00+02:00",
+      "topic": "Automaatiot: kilpailijoiden hinnoista valmiiksi mainoksiksi",
+      "source": {
+        "title": "Tekoälyn oppimisen aikajana · Vaihe 9: Automaatiot",
+        "url": "https://lohiai.wordpress.com/",
+        "wp_page_id": 6,
+        "section": "Vaihe 9"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Tekoälyagentti tarkistaa kilpailijoiden hinnat ja tekee mainokset valmiiksi joka aamu klo 6.",
+      "seo": {
+        "focus_keyword": "markkinoinnin automaatio tekoälyllä",
+        "secondary": ["tekoäly markkinoinnissa", "kilpailijoiden hintaseuranta", "Claude"]
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-9-automaatiot-ai.jpg",
+        "local": "ads/2026-11-29-automaatiot/source.jpg",
+        "alt": "Silmälasipäinen mies juo aamukahvia, kun tietopilvi ohjaa ympärillä pyöriviä rattaita ja lentäviä kirjekuoria."
+      },
+      "creative": {
+        "kicker": "Markkinoinnin automaatio",
+        "headline": "Mainokset valmiina ennen aamukahvia",
+        "sub": "Tekoälyagentti vertaa kilpailijoiden hinnat joka aamu klo 6.",
+        "cta": "Lue, miten se toimii"
+      },
+      "facebook": {
+        "primary_text": "Mitä jos kilpailijoiden hinnat olisi jo tarkistettu ja mainokset tehty ennen kuin keität aamukahvin? ☕\n\nRakensin Clauden kanssa markkinoinnin automaation, joka herää joka aamu klo 6, vertaa kelojen hinnat kolmessa verkkokaupassa ja tekee suurimmista hintaeroista valmiit, lakitarkistetut mainokset.\n\nAikajanalla kerron vaihe vaiheelta, miten tekoäly markkinoinnissa toimii käytännössä ja mitä matkalla opin. 👇",
+        "headline": "Markkinoinnin automaatio tekoälyllä: mainokset valmiina klo 6",
+        "description": "Tekoälyn oppimisen aikajana · Vaihe 9",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-feed"
+      },
+      "instagram": {
+        "caption": "Mainokset valmiina ennen aamukahvia ☕🤖\n\nTekoälyagentti herää joka aamu klo 6, vertaa kilpailijoiden hinnat ja tekee suurimmista eroista valmiit mainokset. Minä vain tarkistan ja hyväksyn.\n\nKoko tarina markkinoinnin automaatiosta tekoälyllä on aikajanalla. Linkki profiilissa.",
+        "hashtags": ["tekoäly", "markkinointi", "markkinoinninautomaatio", "tekoälymarkkinoinnissa", "verkkokauppa", "claude"],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-feed"
+      },
+      "story": {
+        "headline": "Kuka teki mainokset klo 6?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "sticker": "Katso julkaisu",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-11-29-automaatiot/facebook-1200x628.png",
+        "instagram": "ads/2026-11-29-automaatiot/instagram-1080x1350.png",
+        "story": "ads/2026-11-29-automaatiot/story-1080x1920.png"
+      },
+      "drive": {}
+    }
+  ]
+}

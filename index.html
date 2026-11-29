@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metamainonta-simulaattori</title>
+<meta name="description" content="Simulaatio LohiAI:n Meta-mainonnasta: Facebook-postaus, Instagram-julkaisu ja story jokaisesta mainossarjasta. Mitään ei julkaista Metaan.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/creative.css">
+<style>
+:root{
+  --orange:#F57C00; --orange-deep:#B35600; --apricot:#FFB74D; --ink:#21231E; --cream:#FFF6EB;
+  --bg:#F6F4EF; --surface:#FFFFFF; --text:#21231E; --muted:#5f625a; --line:#E3E0D8; --chip:#FFF0DC;
+  --fb-blue:#0866FF; --focus:#B35600;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#161714; --surface:#21231E; --text:#F3F1EC; --muted:#B4B6AE; --line:#34362F; --chip:#3a2a17; --focus:#FFB74D; }
+}
+:root[data-theme="dark"]{ --bg:#161714; --surface:#21231E; --text:#F3F1EC; --muted:#B4B6AE; --line:#34362F; --chip:#3a2a17; --focus:#FFB74D; }
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.5 "Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em}
+.logo i{width:14px;height:14px;border-radius:50%;background:var(--orange);display:inline-block}
+.status{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--muted)}
+.switch{position:relative;width:40px;height:22px;border-radius:999px;background:var(--line);flex:none}
+.switch::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.hero{padding:40px 0 24px}
+.hero h1{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;margin:0 0 12px;font-weight:900;text-wrap:balance}
+.hero p{max-width:68ch;margin:0;color:var(--muted);font-size:17px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.flow li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.flow li b{color:var(--orange-deep);margin-right:6px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .flow li b{color:var(--apricot)}}
+.series{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;margin:24px 0 40px}
+.s-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-start;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:20px}
+.s-time{font-size:14px;font-weight:700;color:var(--orange-deep);text-transform:uppercase;letter-spacing:.05em}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .s-time{color:var(--apricot)}}
+.s-head h2{margin:4px 0 8px;font-size:24px;line-height:1.2;letter-spacing:-.015em;text-wrap:balance}
+.s-msg{margin:0;color:var(--muted);max-width:70ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--chip);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:600}
+.s-target{font-size:14px;min-width:220px}
+.s-target dt{color:var(--muted);font-weight:600}
+.s-target dd{margin:0 0 8px;font-weight:600;word-break:break-word}
+.channels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px;align-items:start}
+@media (max-width:1100px){.channels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.channels{grid-template-columns:1fr}}
+.ch-label{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+.ch-label a{text-transform:none;letter-spacing:0;font-weight:600}
+/* Mockit: Meta-ympäristöt ovat aina vaaleita/mustia omissa sovelluksissaan */
+.mock{background:#fff;color:#050505;border-radius:12px;border:1px solid #dadde1;overflow:hidden;max-width:500px;margin:0 auto;font-size:15px;transition:box-shadow .3s}
+.mock.flash{box-shadow:0 0 0 4px var(--orange)}
+.m-head{display:flex;align-items:center;gap:10px;padding:12px}
+.m-ava{width:40px;height:40px;border-radius:50%;object-fit:cover;background:var(--cream);flex:none}
+.m-name{font-weight:700;line-height:1.2}
+.m-meta{font-size:13px;color:#65676b}
+.m-text{padding:0 12px 12px;white-space:pre-line}
+.m-text.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{background:none;border:0;padding:0 12px 12px;font:inherit;font-weight:600;color:#65676b;cursor:pointer}
+.m-media{position:relative;background:#f0f2f5;overflow:hidden}
+.m-media img{display:block;width:100%;height:auto}
+.m-media .live{position:absolute;left:0;top:0;transform-origin:0 0}
+.fb-link{display:flex;align-items:center;gap:12px;background:#f0f2f5;padding:10px 12px}
+.fb-link .t{flex:1;min-width:0}
+.fb-link .d{font-size:12px;color:#65676b;text-transform:uppercase}
+.fb-link .h{font-weight:700;line-height:1.25}
+.fb-link .s{font-size:13px;color:#65676b}
+.btn-meta{background:#e4e6eb;color:#050505;border-radius:6px;padding:8px 12px;font-weight:600;font-size:14px;text-decoration:none;white-space:nowrap}
+.m-actions{display:flex;justify-content:space-around;border-top:1px solid #dadde1;margin:0 12px;padding:6px 0;color:#65676b;font-weight:600;font-size:14px}
+.ig-cta{display:flex;justify-content:space-between;align-items:center;padding:12px;background:#0095f6;color:#fff;font-weight:600;text-decoration:none}
+.ig-icons{display:flex;gap:14px;padding:10px 12px 4px;font-size:22px}
+.ig-cap{padding:0 12px 14px;white-space:pre-line}
+.ig-cap b{margin-right:6px}
+.ig-tags{color:#00376b}
+/* Story-puhelin */
+.phone{width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/16;background:#000;border-radius:28px;overflow:hidden;position:relative;border:6px solid #111}
+.phone .m-media{position:absolute;inset:0;background:#21231E}
+.phone .m-media img{height:100%;object-fit:cover}
+.st-bar{position:absolute;left:10px;right:10px;top:10px;height:3px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden;z-index:2}
+.st-bar i{display:block;height:100%;width:0;background:#fff;animation:st 6s linear infinite}
+@keyframes st{to{width:100%}}
+@media (prefers-reduced-motion: reduce){.st-bar i{animation:none;width:40%}}
+.st-head{position:absolute;left:12px;right:12px;top:22px;display:flex;align-items:center;gap:8px;color:#fff;font-size:13px;font-weight:600;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.st-head img{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.st-tap{position:absolute;left:5.5%;top:73%;width:47%;height:9%;z-index:3;border:0;background:transparent;cursor:pointer;border-radius:12px}
+.st-tap:hover{background:rgba(255,255,255,.12)}
+.st-hint{text-align:center;font-size:13px;color:var(--muted);margin:10px 0 0}
+details.api{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+details.api summary{cursor:pointer;font-weight:700}
+details.api pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;font:12.5px/1.5 ui-monospace,"JetBrains Mono",monospace;max-height:420px}
+.results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+@media (max-width:720px){.results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.results div{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--muted)}
+.results b{display:block;font-size:20px;color:var(--text)}
+footer{color:var(--muted);font-size:14px;padding:16px 0 48px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="logo"><i></i>Metamainonta</div>
+  <div class="status" title="Mitään ei lähetetä Metaan"><span class="switch" aria-hidden="true"></span>Meta-yhteys: pois päältä (simulaatio)</div>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Näin LohiAI:n mainoskoneisto toimisi Metassa</h1>
+    <p>Jokainen mainossarja tehdään LohiAI-sivuston sisällöstä ja kuvista. Sarjassa on Facebook-postaus, Instagram-julkaisu ja story, joka ohjaa julkaisuun. Kaikkien tavoite on sama: tuoda lukija sivustolle lukemaan aiheesta lisää. Sivu näyttää, mitä Metaan lähetettäisiin, jos yhteys olisi päällä.</p>
+    <ol class="flow">
+      <li><b>1</b>WordPress-sisältö</li><li><b>2</b>Yksi viesti ja hakusana</li><li><b>3</b>FB, IG ja story</li><li><b>4</b>Kuvat Driveen</li><li><b>5</b>Liikenne sivustolle</li>
+    </ol>
+  </section>
+  <div id="feed" aria-live="polite"><p class="empty">Ladataan mainossarjoja…</p></div>
+</main>
+<footer class="wrap">Simulaatio. Mainoksia ei julkaista eikä niistä makseta. Sisällöt ja kuvat: <a href="https://lohiai.wordpress.com/">lohiai.wordpress.com</a>.</footer>
+
+<script src="assets/creative.js"></script>
+<script>
+const { creative, esc, SIZES } = MetaCreative;
+const fmtTime = (iso) => new Intl.DateTimeFormat('fi-FI', { timeZone: 'Europe/Helsinki', day: 'numeric', month: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
+const host = (u) => new URL(u).hostname.toUpperCase();
+
+function media(s, f, brand, extraClass = '') {
+  const [w, h] = SIZES[f];
+  return `<div class="m-media ${extraClass}" data-f="${f}" data-id="${esc(s.id)}" style="aspect-ratio:${w}/${h}">
+    <img src="${esc(s.assets[f])}" alt="${esc(s.creative.headline)}: ${esc(s.image.alt)}" loading="lazy" width="${w}" height="${h}" onerror="liveFallback(this)"></div>`;
+}
+// Jos PNG:tä ei vielä ole renderöity, näytetään sama mainos suoraan HTML:nä.
+let DATA;
+function liveFallback(img) {
+  const box = img.parentElement, f = box.dataset.f, s = DATA.series.find((x) => x.id === box.dataset.id);
+  const live = document.createElement('div'); live.className = 'live'; live.setAttribute('aria-hidden', 'true');
+  live.innerHTML = creative(s, f, DATA.brand); img.replaceWith(live);
+  const fit = () => { live.style.transform = `scale(${box.clientWidth / SIZES[f][0]})`; };
+  fit(); new ResizeObserver(fit).observe(box);
+}
+function avatar(b) { return `<img class="m-ava" src="${esc(b.avatar.local)}" onerror="this.onerror=null;this.src='${esc(b.avatar.url)}'" alt="">`; }
+
+function fb(s, b) {
+  const p = s.facebook;
+  return `<div class="mock" id="fb-${esc(s.id)}">
+    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.name)}</div><div class="m-meta">Sponsoroitu · 🌐</div></div></div>
+    <div class="m-text clamp">${esc(p.primary_text)}</div><button class="more" type="button" onclick="this.previousElementSibling.classList.toggle('clamp');this.textContent=this.textContent==='Näytä lisää'?'Näytä vähemmän':'Näytä lisää'">Näytä lisää</button>
+    ${media(s, 'facebook', b)}
+    <div class="fb-link"><div class="t"><div class="d">${esc(host(p.url))}</div><div class="h">${esc(p.headline)}</div><div class="s">${esc(p.description)}</div></div>
+      <a class="btn-meta" href="${esc(p.url)}" target="_blank" rel="noopener">Lue lisää</a></div>
+    <div class="m-actions"><span>👍 Tykkää</span><span>💬 Kommentoi</span><span>↗ Jaa</span></div></div>`;
+}
+function ig(s, b) {
+  const p = s.instagram;
+  return `<div class="mock" id="ig-${esc(s.id)}">
+    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.handle)}</div><div class="m-meta">Sponsoroitu</div></div></div>
+    ${media(s, 'instagram', b)}
+    <a class="ig-cta" href="${esc(p.url)}" target="_blank" rel="noopener"><span>Lue lisää</span><span aria-hidden="true">›</span></a>
+    <div class="ig-icons" aria-hidden="true">♡ 💬 ➤</div>
+    <div class="ig-cap"><b>${esc(b.handle)}</b>${esc(p.caption)}\n<span class="ig-tags">${p.hashtags.map((h) => '#' + esc(h)).join(' ')}</span></div></div>`;
+}
+function story(s, b) {
+  const target = s.story.points_to === 'facebook' ? 'fb' : 'ig';
+  return `<div class="phone">
+    <div class="st-bar"><i></i></div>
+    <div class="st-head"><img src="${esc(b.avatar.local)}" onerror="this.onerror=null;this.src='${esc(b.avatar.url)}'" alt="">${esc(b.handle)} · Sponsoroitu</div>
+    ${media(s, 'story', b)}
+    <button class="st-tap" type="button" aria-label="${esc(s.story.sticker)}: siirry julkaisuun" onclick="goPost('${target}-${esc(s.id)}')"></button></div>
+    <p class="st-hint">Napauta tarraa: story vie julkaisuun.</p>`;
+}
+function goPost(id) {
+  const el = document.getElementById(id);
+  el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600);
+}
+function apiPayload(s) {
+  const ad = (name, placement, f, link, spec) => ({ name, placement, creative: { object_story_spec: { page_id: '<FACEBOOK_PAGE_ID>', instagram_user_id: '<IG_USER_ID>', link_data: { link, ...spec, image_hash: `<upload: ${s.assets[f]}>`, call_to_action: { type: 'LEARN_MORE', value: { link } } } } }, status: 'PAUSED' });
+  return {
+    dry_run: true,
+    campaign: { name: `Metamainonta – ${s.id}`, objective: s.objective, status: 'PAUSED', special_ad_categories: [] },
+    ad_set: { name: `${s.id} – Suomi`, optimization_goal: 'LANDING_PAGE_VIEWS', billing_event: 'IMPRESSIONS', targeting: { geo_locations: { countries: ['FI'] }, age_min: 25, publisher_platforms: ['facebook', 'instagram'], facebook_positions: ['feed'], instagram_positions: ['stream', 'story'] } },
+    ads: [
+      ad(`${s.id} – FB feed`, 'facebook_feed', 'facebook', s.facebook.url, { message: s.facebook.primary_text, name: s.facebook.headline, description: s.facebook.description }),
+      ad(`${s.id} – IG feed`, 'instagram_stream', 'instagram', s.instagram.url, { message: s.instagram.caption + '\n\n' + s.instagram.hashtags.map((h) => '#' + h).join(' ') }),
+      ad(`${s.id} – IG story`, 'instagram_story', 'story', s.story.url, { message: s.story.headline }),
+    ],
+  };
+}
+function driveLinks(s) {
+  const d = s.drive || {};
+  return ['facebook', 'instagram', 'story'].map((f) => d[f] ? `<a href="${esc(d[f])}" target="_blank" rel="noopener">Drive</a>` : '');
+}
+function render(data) {
+  DATA = data;
+  const b = data.brand;
+  const list = [...data.series].sort((a, z) => z.created_at.localeCompare(a.created_at));
+  if (!list.length) { document.getElementById('feed').innerHTML = '<p class="empty">Ei vielä mainossarjoja.</p>'; return; }
+  document.getElementById('feed').innerHTML = list.map((s) => {
+    const dl = driveLinks(s);
+    return `<article class="series" id="${esc(s.id)}">
+    <div class="s-head"><div>
+      <div class="s-time"><time datetime="${esc(s.created_at)}">${fmtTime(s.created_at)}</time></div>
+      <h2>${esc(s.topic)}</h2>
+      <p class="s-msg"><strong>Yksi viesti:</strong> ${esc(s.key_message)}</p>
+      <div class="chips"><span class="chip">Tavoite: liikenne sivustolle</span><span class="chip">Hakusana: ${esc(s.seo.focus_keyword)}</span>${s.seo.secondary.map((k) => `<span class="chip">${esc(k)}</span>`).join('')}</div>
+    </div>
+    <dl class="s-target"><dt>Lähde</dt><dd><a href="${esc(s.source.url)}" target="_blank" rel="noopener">${esc(s.source.title)}</a></dd>
+      <dt>Kohdesivu</dt><dd>${esc(new URL(s.facebook.url).hostname)} + UTM-seuranta</dd></dl></div>
+    <div class="channels">
+      <section><h3 class="ch-label"><span>Facebook · syöte</span>${dl[0]}</h3>${fb(s, b)}</section>
+      <section><h3 class="ch-label"><span>Instagram · syöte</span>${dl[1]}</h3>${ig(s, b)}</section>
+      <section><h3 class="ch-label"><span>Instagram · story</span>${dl[2]}</h3>${story(s, b)}</section>
+    </div>
+    <div class="results" aria-label="Tulokset">
+      <div><b>–</b>Näyttökerrat</div><div><b>–</b>Linkin klikkaukset</div><div><b>–</b>Sivun lataukset</div><div><b>–</b>Hinta / klikkaus</div>
+    </div>
+    <details class="api"><summary>Mitä Metaan lähetettäisiin (simuloitu API-kutsu)</summary><pre>${esc(JSON.stringify(apiPayload(s), null, 2))}</pre>
+      <p>Tulokset täyttyvät vasta, kun Meta-yhteys kytketään päälle.</p></details>
+  </article>`;
+  }).join('');
+}
+fetch('data/series.json', { cache: 'no-store' }).then((r) => r.json()).then(render)
+  .catch(() => { document.getElementById('feed').innerHTML = '<p class="empty">Mainossarjoja ei saatu ladattua. Päivitä sivu hetken kuluttua.</p>'; });
+</script>
+</body>
+</html>
