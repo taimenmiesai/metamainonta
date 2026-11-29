@@ -63,7 +63,7 @@
         "url": "https://lohiai.wordpress.com/projektit/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-sivutarkastaja-feed"
       },
       "story": {
-        "headline": "Miltä verkkosivu näyttää värisokealle?",
+        "headline": "Sivu värisokean silmin?",
         "sub": "Vastaus uusimmassa julkaisussa.",
         "teaser": "Uusi julkaisu",
         "cta_hint": "Lue lisää",
@@ -118,7 +118,7 @@
           "area": "Meta",
           "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
           "ok": true,
-          "note": "Storyn kysymys koskee verkkosivua ('Miltä verkkosivu näyttää värisokealle?'), ei väitä lukijan olevan värisokea tai heikkonäköinen"
+          "note": "Storyn kysymys koskee verkkosivua ('Sivu värisokean silmin?'), ei väitä lukijan olevan värisokea tai heikkonäköinen"
         },
         {
           "area": "Meta",
