@@ -196,6 +196,10 @@ function apiPayload(s) {
       ad(`${s.id} – IG feed`, 'instagram_stream', 'instagram', s.instagram.url, { message: s.instagram.caption + '\n\n' + s.instagram.hashtags.map((h) => '#' + h).join(' ') }),
       ad(`${s.id} – IG story`, 'instagram_story', 'story', s.story.url, { message: s.story.headline }),
     ],
+    same_series_on_other_platforms: {
+      google_ads_demand_gen: { headlines: [s.facebook.headline, s.creative.headline], descriptions: [s.key_message], images: [s.assets.facebook, s.assets.instagram], final_url: s.facebook.url.replace('utm_source=facebook', 'utm_source=google') },
+      note: 'Sama sisältö ja kuvat sopivat myös esim. LinkedIn-, TikTok- ja Microsoft Ads -mainoksiin; vain julkaisurajapinta vaihtuu.',
+    },
   };
 }
 function checks(s) {
@@ -231,7 +235,7 @@ function render(data) {
       <div><b>–</b>Näyttökerrat</div><div><b>–</b>Linkin klikkaukset</div><div><b>–</b>Sivun lataukset</div><div><b>–</b>Hinta / klikkaus</div>
     </div>
     ${checks(s)}
-    <details class="api"><summary>Mitä Metaan lähetettäisiin (simuloitu API-kutsu)</summary><pre>${esc(JSON.stringify(apiPayload(s), null, 2))}</pre>
+    <details class="api"><summary>Mitä Metaan ja muihin mainosjärjestelmiin lähetettäisiin (simuloitu API-kutsu)</summary><pre>${esc(JSON.stringify(apiPayload(s), null, 2))}</pre>
       <p>Tulokset täyttyvät vasta, kun Meta-yhteys kytketään päälle.</p></details>
   </article>`;
   }).join('');

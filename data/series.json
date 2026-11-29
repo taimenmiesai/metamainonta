@@ -12,75 +12,71 @@
   },
   "series": [
     {
-      "id": "2026-11-29-automaatiot",
+      "id": "2026-11-29-mainoskoneisto",
       "created_at": "2026-11-29T07:00:00+02:00",
-      "topic": "Automaatiot: kilpailijoiden hinnoista valmiiksi mainoksiksi",
+      "topic": "Mainoskoneisto: tekoäly tekee mainossarjat sivuston sisällöistä",
       "source": {
-        "title": "Tekoälyn oppimisen aikajana · Vaihe 9: Automaatiot",
+        "title": "Tekoälyn oppimisen aikajana · Mainokset ja automaatiot",
         "url": "https://lohiai.wordpress.com/",
         "wp_page_id": 6,
-        "section": "Vaihe 9"
+        "section": "Mainoskoneisto (vaiheet 6–9)"
       },
       "objective": "OUTCOME_TRAFFIC",
-      "key_message": "Tekoälyagentti vertaa kilpailijoiden hinnat ja tekee mainokset valmiiksi joka aamu klo 6.",
+      "key_message": "Tekoäly tekee yhdestä sivuston aiheesta valmiin mainossarjan: Facebook-postauksen, Instagram-julkaisun ja storyn.",
       "seo": {
-        "focus_keyword": "markkinoinnin automaatio tekoälyllä",
+        "focus_keyword": "mainosten tekeminen tekoälyllä",
         "secondary": [
-          "tekoäly markkinoinnissa",
-          "kilpailijoiden hintaseuranta",
-          "Claude"
+          "markkinoinnin automaatio",
+          "somemainonta",
+          "Google Ads"
         ],
-        "ai_summary": "LohiAI:n tekoälyagentti vertaa joka aamu klo 6 kilpailijoiden kelahinnat kolmessa verkkokaupassa ja tekee hintaeroista mainosluonnokset, joiden hintaväitteet tarkistetaan 30 päivän alimmasta hinnasta."
+        "ai_summary": "LohiAI:n mainoskoneisto tekee Clauden avulla yhdestä verkkosivun aiheesta Facebook-postauksen, Instagram-julkaisun ja storyn, ja samaa koneistoa voi käyttää myös Google Adsissa ja muissa mainosjärjestelmissä."
       },
       "image": {
         "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-9-automaatiot-ai.jpg",
-        "local": "ads/2026-11-29-automaatiot/source.jpg",
+        "local": "ads/2026-11-29-mainoskoneisto/source.jpg",
         "alt": "Silmälasipäinen mies juo aamukahvia, kun tietopilvi ohjaa ympärillä pyöriviä rattaita ja lentäviä kirjekuoria."
       },
       "creative": {
         "kicker": "Markkinoinnin automaatio",
-        "headline": "Mainokset valmiina ennen aamukahvia",
-        "sub": "Tekoälyagentti vertaa kilpailijoiden hinnat joka aamu klo 6.",
+        "headline": "Mainossarja valmiina ennen aamukahvia",
+        "sub": "Tekoäly tekee sivuston sisällöistä FB-, IG- ja story-mainokset.",
         "cta": "Lue, miten se toimii"
       },
       "facebook": {
-        "primary_text": "Markkinoinnin automaatio tekoälyllä: kilpailijoiden hinnat on verrattu ja mainokset valmiina ennen aamukahvia. ☕\n\nRakensin Clauden kanssa agentin, joka käynnistyy joka aamu klo 6, vertaa kelojen hinnat kolmessa suomalaisessa verkkokaupassa ja tekee suurimmista hintaeroista mainosluonnokset. Jokaisen hintaväitteen se tarkistaa 30 päivän alimmasta hinnasta, ja minä hyväksyn mainokset ennen käyttöä.\n\nLue aikajanalta, miten tekoäly markkinoinnissa toimii käytännössä. 👇",
-        "headline": "Markkinoinnin automaatio tekoälyllä",
-        "description": "Tekoälyn oppimisen aikajana · Vaihe 9",
+        "primary_text": "Mainosten tekeminen tekoälyllä: yhdestä verkkosivun aiheesta syntyy Facebook-postaus, Instagram-julkaisu ja story ennen aamukahvia. ☕\n\nRakensin Clauden kanssa mainoskoneiston, joka poimii aiheen sivustoltani, kirjoittaa hakukoneita ajatellen optimoidut tekstit, tekee kuvat kolmeen formaattiin ja tallentaa ne Driveen. Minä tarkistan ja hyväksyn jokaisen sarjan.\n\nSama koneisto sopii myös Google Adsiin ja muihin mainosjärjestelmiin: vain julkaisukanava vaihtuu.\n\nLue aikajanalta, miten tekoäly markkinoinnissa toimii käytännössä. 👇",
+        "headline": "Mainosten tekeminen tekoälyllä",
+        "description": "Tekoälyn oppimisen aikajana · LohiAI",
         "cta": "LEARN_MORE",
-        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-feed"
+        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-mainoskoneisto-feed"
       },
       "instagram": {
-        "caption": "Markkinoinnin automaatio tekoälyllä ☕🤖 Mainokset valmiina ennen aamukahvia.\n\nAgentti vertaa joka aamu klo 6 kilpailijoiden hinnat, tekee suurimmista eroista mainosluonnokset ja tarkistaa hintaväitteet 30 päivän alimmasta hinnasta. Minä tarkistan ja hyväksyn.\n\nKoko tarina on LohiAI-aikajanalla, linkki yllä.",
+        "caption": "Mainosten tekeminen tekoälyllä ☕🤖 Mainossarja valmiina ennen aamukahvia.\n\nYhdestä sivuston aiheesta syntyy Facebook-postaus, Instagram-julkaisu ja story. Tekstit optimoidaan hakukoneille, kuvat tehdään kolmeen formaattiin, ja minä hyväksyn lopputuloksen.\n\nSama koneisto sopii myös Google Adsiin ja muihin mainosjärjestelmiin.\n\nKoko tarina on LohiAI-aikajanalla, linkki yllä.",
         "hashtags": [
           "tekoäly",
           "markkinointi",
           "markkinoinninautomaatio",
-          "tekoälymarkkinoinnissa",
-          "verkkokauppa",
+          "somemainonta",
+          "googleads",
           "claude"
         ],
         "cta": "LEARN_MORE",
-        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-feed"
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-mainoskoneisto-feed"
       },
       "story": {
-        "headline": "Kuka teki mainokset klo 6?",
+        "headline": "Kuka teki tämän mainoksen?",
         "sub": "Vastaus uusimmassa julkaisussa.",
         "teaser": "Uusi julkaisu",
         "cta_hint": "Lue lisää",
         "points_to": "instagram",
-        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-story"
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-mainoskoneisto-story"
       },
       "assets": {
-        "facebook": "ads/2026-11-29-automaatiot/facebook-1200x628.png",
-        "instagram": "ads/2026-11-29-automaatiot/instagram-1080x1350.png",
-        "story": "ads/2026-11-29-automaatiot/story-1080x1920.png"
+        "facebook": "ads/2026-11-29-mainoskoneisto/facebook-1200x628.png",
+        "instagram": "ads/2026-11-29-mainoskoneisto/instagram-1080x1350.png",
+        "story": "ads/2026-11-29-mainoskoneisto/story-1080x1920.png"
       },
-      "drive": {
-        "facebook": "https://drive.google.com/file/d/197Bnud25MlDnRBPQaSog6eh_7t5vRBCX/view",
-        "instagram": "https://drive.google.com/file/d/1OaplCj62QCVyrcQB1kuM6w3LBaYzxjq_/view",
-        "story": "https://drive.google.com/file/d/14oHtOyAHrDvYk8_ISlq_ZhfH45IBN4t2/view"
-      },
+      "drive": {},
       "ai_generated_image": true,
       "compliance": [
         {
@@ -93,7 +89,7 @@
           "area": "Laki",
           "check": "Ei harhaanjohtavia väitteitä",
           "ok": true,
-          "note": "Väitteet perustuvat aikajanan vaiheeseen 9; 'lakitarkistettu' korvattu tarkalla kuvauksella"
+          "note": "Väitteet kuvaavat tätä mainoskoneistoa; Google Ads ja muut alustat esitetään mahdollisuutena, ei valmiina integraationa"
         },
         {
           "area": "Laki",
@@ -129,13 +125,13 @@
           "area": "Meta",
           "check": "Kohdesivu vastaa mainosta",
           "ok": true,
-          "note": "Aikajanalla on vaihe 9 samasta aiheesta"
+          "note": "Aikajanalla on vaiheet mainoksista, Google Adsista, Meta adsista ja automaatioista"
         },
         {
           "area": "Haku ja AI",
           "check": "Hakusana tekstin alussa",
           "ok": true,
-          "note": "'Markkinoinnin automaatio tekoälyllä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+          "note": "'Mainosten tekeminen tekoälyllä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
         },
         {
           "area": "Haku ja AI",
