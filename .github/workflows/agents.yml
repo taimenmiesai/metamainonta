@@ -1,0 +1,25 @@
+name: Hae agenttikuvat
+on:
+  push:
+    branches: [videot]
+    paths: ['.github/workflows/agents.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lataa kuvat
+        run: |
+          mkdir -p src
+          for a in sherlock john-dalton tove zuckerberg; do
+            curl -fsSL -o src/$a.webp "https://lohiai.wordpress.com/wp-content/uploads/2026/11/agentti-$a.webp"
+          done
+          ls -la src
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add src
+          git commit -m "Agenttikuvat [skip ci]" && git push origin videot
