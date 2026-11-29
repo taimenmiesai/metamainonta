@@ -12,6 +12,165 @@
   },
   "series": [
     {
+      "id": "2026-11-29-liitannaiset",
+      "created_at": "2026-11-29T07:47:00+02:00",
+      "topic": "Liitännäiset-sivu: kaaviot siitä, mitä tietoa Claude lukee ja kirjoittaa MCP-liitäntöjen kautta",
+      "source": {
+        "title": "Liitännäiset",
+        "url": "https://lohiai.wordpress.com/liitannaiset/",
+        "wp_page_id": 104,
+        "section": "Liitännäiset (aikajanan vaihe 15)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "LohiAI-sivuston Liitännäiset-sivu näyttää kaavioina, mitä tietoa Claude lukee ja kirjoittaa jokaisessa MCP-liitännällä kytketyssä palvelussa.",
+      "seo": {
+        "focus_keyword": "Clauden MCP-liitännät",
+        "secondary": [
+          "MCP Model Context Protocol",
+          "Claude connectorit",
+          "tekoäly ja WordPress"
+        ],
+        "ai_summary": "LohiAI julkaisi 27.11.2026 lohiai.wordpress.com-sivustolle Liitännäiset-sivun, joka näyttää kaavioina, mitä tietoa Claude lukee ja kirjoittaa MCP-liitäntöjen kautta kytketyissä palveluissa, kuten WordPress.comissa, Gmailissa, Google Drivessa, Canvassa ja GitHubissa."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-10-wordpress-ai-v2.jpg",
+        "local": "ads/2026-11-29-liitannaiset/source.jpg",
+        "alt": "Silmälasipäinen mies istuu kannettavan ääressä iltavalossa, näytöllä aikajana, ja tietopilvi leijuu hänen vieressään."
+      },
+      "creative": {
+        "kicker": "Liitännäiset",
+        "headline": "Clauden liitännäiset kaavioina",
+        "sub": "Näe, mitä tietoa kulkee Clauden ja palveluiden välillä.",
+        "cta": "Katso kaaviot"
+      },
+      "facebook": {
+        "primary_text": "Clauden MCP-liitännät kaavioina: Liitännäiset-sivu näyttää, mitä tietoa Claude lukee ja kirjoittaa kussakin palvelussa. 🔌\n\nMCP (Model Context Protocol) on avoin standardi, jota voi verrata USB-liitäntään: kun palvelulla on MCP-liitäntä, tekoäly osaa käyttää sitä ilman erillistä räätälöintiä. Claude on kytketty esimerkiksi WordPress.comiin, Gmailiin, Google Driveen, Canvaan ja GitHubiin.\n\nJokainen liitännäinen kytketään omilla tunnuksilla, ja tärkeissä muutoksissa, kuten julkaisussa, Claude kysyy ensin lupaa.\n\nLue LohiAI-sivuston Liitännäiset-sivulta, mitä dataa kulkee mihinkin. 👇",
+        "headline": "Clauden MCP-liitännät kaavioina",
+        "description": "Liitännäiset · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/liitannaiset/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-liitannaiset-feed"
+      },
+      "instagram": {
+        "caption": "Clauden MCP-liitännät kaavioina 🔌 Liitännäiset-sivu näyttää jokaisesta palvelusta, mitä tietoa Claude lukee (←) ja mitä se kirjoittaa (→).\n\nMukana ovat muun muassa WordPress.com, Gmail, Google Drive, Canva, GitHub ja Google Search Console. Julkaisu ja sähköpostin lähetys tapahtuvat vasta luvalla.\n\nLue lisää LohiAI-sivuston Liitännäiset-sivulta, linkki yllä.",
+        "hashtags": [
+          "mcp",
+          "claude",
+          "tekoäly",
+          "automaatio",
+          "liitännäiset"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/liitannaiset/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-liitannaiset-feed"
+      },
+      "story": {
+        "headline": "Mitä Claude saa lukea?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/liitannaiset/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-liitannaiset-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-11-29-liitannaiset/facebook-1200x628.png",
+        "instagram": "ads/2026-11-29-liitannaiset/instagram-1080x1350.png",
+        "story": "ads/2026-11-29-liitannaiset/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (MCP avoin standardi, USB-vertaus, kytketyt palvelut, lukee/kirjoittaa-kaaviot, omat tunnukset, lupa ennen julkaisua ja lähetystä, julkaisu 27.11.2026) löytyvät Liitännäiset-sivulta ja aikajanan vaiheesta 15; ei 'paras'- tai takuuväitteitä"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Sisältö tekoälytyökaluista aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude, WordPress.com, Gmail, Google Drive, Canva, GitHub ja Search Console mainitaan vain kuvailevasti kytkettyinä palveluina, ei kumppanuutta vihjaten"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Storyn kysymys koskee Claudea ('Mitä Claude saa lukea?'), ei lukijaa; tekstit eivät puhuttele lukijan ominaisuuksia"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen kuvaus sivun sisällöstä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Liitännäiset-sivulla on MCP-selitys ja datavirtakaavio jokaisesta palvelusta; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 31 merkkiä; ensimmäinen virke 121 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Clauden MCP-liitännät' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-sivutarkastaja",
       "created_at": "2026-11-29T07:30:00+02:00",
       "topic": "Sivutarkastaja: verkkopalvelu, joka tarkastaa verkkosivun saavutettavuuden",
