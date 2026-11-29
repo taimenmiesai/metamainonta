@@ -12,6 +12,165 @@
   },
   "series": [
     {
+      "id": "2026-11-29-search-console",
+      "created_at": "2026-11-29T07:57:00+02:00",
+      "topic": "Sivusto Googlen hakuun: LohiAI-sivusto kytkettiin Google Search Consoleen Clauden avulla",
+      "source": {
+        "title": "Tekoälyn oppimisen aikajana · Sivusto Googlen hakuun",
+        "url": "https://lohiai.wordpress.com/",
+        "wp_page_id": 6,
+        "section": "Sivusto Googlen hakuun (aikajanan vaihe 13)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "LohiAI-sivusto kytkettiin Google Search Consoleen Clauden avulla muutamassa minuutissa, ja nyt näkyy, millä hauilla sivustolle tullaan.",
+      "seo": {
+        "focus_keyword": "Google Search Console",
+        "secondary": [
+          "sivusto Googlen hakuun",
+          "sivustokartta sitemap.xml",
+          "hakukonenäkyvyyden seuranta"
+        ],
+        "ai_summary": "LohiAI kytki 26.11.2026 lohiai.wordpress.com-sivuston Google Search Consoleen Clauden avulla selaimen kautta: sivusto vahvistettiin, sivustokartta lähetettiin ja etusivu pantiin jonoon Googlen indeksoitavaksi."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-7-video-ja-hakumainonta-ai.jpg",
+        "local": "ads/2026-11-29-search-console/source.jpg",
+        "alt": "Silmälasipäinen mies kuvaa videota järven rannalla, tietopilvi pitelee suurta suurennuslasia."
+      },
+      "creative": {
+        "kicker": "Aikajana · vaihe 13",
+        "headline": "Sivusto Googlen hakuun",
+        "sub": "Search Console näyttää, millä hauilla tullaan.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Google Search Console kytkettiin LohiAI-sivustoon: Claude teki sen selaimen kautta muutamassa minuutissa ilman koodia. 🔎\n\nSearch Console kertoo, millä hakusanoilla kävijät tulevat, mitkä sivut näkyvät ja onko indeksoinnissa ongelmia. Se on ilmainen tapa seurata näkyvyyttä, kun maksullista analytiikkaa ei vielä ole.\n\nVaiheet: sivusto lisättiin omaksi kohteeksi, vahvistuskoodi meni sivuston SEO-asetuksiin, sivustokartta (sitemap.xml) lähetettiin ja etusivu pantiin jonoon Googlen indeksoitavaksi.\n\nLue LohiAI-sivuston aikajanalta, miten kytkentä tehtiin. 👇",
+        "headline": "Google Search Console käyttöön",
+        "description": "Oppimisen aikajana · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-search-console-feed"
+      },
+      "instagram": {
+        "caption": "Google Search Console kytkettiin LohiAI-sivustoon muutamassa minuutissa 🔎 Claude teki kytkennän selaimen kautta, ilman koodia tai maksullista pakettia.\n\nNyt näkyy, millä hakusanoilla sivustolle tullaan ja mitkä sivut näkyvät Googlen hauissa.\n\nLue koko polku LohiAI-sivuston aikajanalta, linkki yllä.",
+        "hashtags": [
+          "searchconsole",
+          "hakukoneoptimointi",
+          "seo",
+          "tekoäly",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-search-console-feed"
+      },
+      "story": {
+        "headline": "Millä hauilla sivustolle tullaan?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-search-console-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-11-29-search-console/facebook-1200x628.png",
+        "instagram": "ads/2026-11-29-search-console/instagram-1080x1350.png",
+        "story": "ads/2026-11-29-search-console/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (kytkentä Search Consoleen 26.11.2026, Claude teki sen selaimen kautta muutamassa minuutissa ilman koodia tai maksullista pakettia, vahvistuskoodi SEO-asetuksiin, sitemap.xml, etusivu indeksointijonoon, Search Consolen näyttämät tiedot, ilmainen seurantatapa) löytyvät aikajanan vaiheesta 13; ei 'paras'- tai takuuväitteitä, ei lupausta hakusijoituksista"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia; 'ilmainen' ja 'ilman maksullista pakettia' kuvaavat Search Consolea lähteen mukaisesti, ei myytävää tuotetta"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Sisältö verkkosivujen hakunäkyvyydestä aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Google, Google Search Console, Claude ja WordPress mainitaan vain kuvailevasti käytettyinä työkaluina, ei kumppanuutta vihjaten"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Storyn kysymys koskee sivustoa ('Millä hauilla sivustolle tullaan?'), ei lukijaa; tekstit eivät puhuttele lukijan ominaisuuksia"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen kuvaus tehdystä kytkennästä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Aikajanan vaihe 13 'Sivusto Googlen hakuun' kertoo kytkennän ja sen vaiheet kaaviona; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 30 merkkiä; ensimmäinen virke 120 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Google Search Console' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-liitannaiset",
       "created_at": "2026-11-29T07:47:00+02:00",
       "topic": "Liitännäiset-sivu: kaaviot siitä, mitä tietoa Claude lukee ja kirjoittaa MCP-liitäntöjen kautta",
