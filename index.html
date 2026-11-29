@@ -206,17 +206,12 @@ function checks(s) {
   if (!s.compliance) return '';
   return `<section class="checks"><h3>Tarkistukset: laki, Metan ohjeet, haku ja tekoäly</h3><ul>${s.compliance.map((c) => `<li><span class="${c.ok ? 'ok' : 'no'}" aria-label="${c.ok ? 'kunnossa' : 'korjattava'}">${c.ok ? '✓' : '✕'}</span><div><span class="area">${esc(c.area)}:</span> ${esc(c.check)}<small>${esc(c.note)}</small></div></li>`).join('')}</ul></section>`;
 }
-function driveLinks(s) {
-  const d = s.drive || {};
-  return ['facebook', 'instagram', 'story'].map((f) => d[f] ? `<a href="${esc(d[f])}" target="_blank" rel="noopener">Drive</a>` : '');
-}
 function render(data) {
   DATA = data;
   const b = data.brand;
   const list = [...data.series].sort((a, z) => z.created_at.localeCompare(a.created_at));
   if (!list.length) { document.getElementById('feed').innerHTML = '<p class="empty">Ei vielä mainossarjoja.</p>'; return; }
   document.getElementById('feed').innerHTML = list.map((s) => {
-    const dl = driveLinks(s);
     return `<article class="series" id="${esc(s.id)}">
     <div class="s-head"><div>
       <div class="s-time"><time datetime="${esc(s.created_at)}">${fmtTime(s.created_at)}</time></div>
@@ -227,9 +222,9 @@ function render(data) {
     <dl class="s-target"><dt>Lähde</dt><dd><a href="${esc(s.source.url)}" target="_blank" rel="noopener">${esc(s.source.title)}</a></dd>
       <dt>Kohdesivu</dt><dd>${esc(new URL(s.facebook.url).hostname)} + UTM-seuranta</dd></dl></div>
     <div class="channels">
-      <section><h3 class="ch-label"><span>Facebook · syöte</span>${dl[0]}</h3>${fb(s, b)}</section>
-      <section><h3 class="ch-label"><span>Instagram · syöte</span>${dl[1]}</h3>${ig(s, b)}</section>
-      <section><h3 class="ch-label"><span>Instagram · story</span>${dl[2]}</h3>${story(s, b)}</section>
+      <section><h3 class="ch-label"><span>Facebook · syöte</span></h3>${fb(s, b)}</section>
+      <section><h3 class="ch-label"><span>Instagram · syöte</span></h3>${ig(s, b)}</section>
+      <section><h3 class="ch-label"><span>Instagram · story</span></h3>${story(s, b)}</section>
     </div>
     <div class="results" aria-label="Tulokset">
       <div><b>–</b>Näyttökerrat</div><div><b>–</b>Linkin klikkaukset</div><div><b>–</b>Sivun lataukset</div><div><b>–</b>Hinta / klikkaus</div>

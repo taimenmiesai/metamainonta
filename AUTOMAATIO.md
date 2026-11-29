@@ -20,7 +20,7 @@ Ajastettu tehtävä tekee joka kolmas päivä klo 6.51 (Suomen aikaa) yhden uude
    lataa kuvat, renderöi PNG:t ja julkaisee sivun.
 7. **Drive.** Kun Actions on valmis, lataa PNG:t (raw.githubusercontent.com) ja tallenna ne
    Google Driven kansioon **Metamainonta** (id `1-lb2w2Yt6C6BorRkq0vp896dDee10oi-`) nimellä `<id>_facebook.png` jne. Kirjaa linkit
-   sarjan `drive`-kenttään ja pushaa.
+   sarjan `drive`-kenttään ja pushaa. Drive-linkit ovat vain sisäiseen käyttöön (sähköposti): **älä näytä Drive-linkkejä tai -kansiota sivustolla.**
 
 ## Pakolliset vaatimukset jokaiselle sarjalle
 
