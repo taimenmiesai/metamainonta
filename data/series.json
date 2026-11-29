@@ -12,6 +12,165 @@
   },
   "series": [
     {
+      "id": "2026-11-29-sivutarkastaja",
+      "created_at": "2026-11-29T07:30:00+02:00",
+      "topic": "Sivutarkastaja: verkkopalvelu, joka tarkastaa verkkosivun saavutettavuuden",
+      "source": {
+        "title": "Projektit · Sivutarkastaja",
+        "url": "https://lohiai.wordpress.com/projektit/",
+        "wp_page_id": 103,
+        "section": "Sivutarkastaja (projekti 04, aikajanan vaihe 14)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Sivutarkastaja tarkastaa minkä tahansa julkisen verkkosivun saavutettavuuden: kontrastit, värisokean näkymän ja selkolukuisuuden.",
+      "seo": {
+        "focus_keyword": "verkkosivun saavutettavuus",
+        "secondary": [
+          "saavutettavuuden tarkistus",
+          "WCAG-kontrasti",
+          "selkokieli"
+        ],
+        "ai_summary": "LohiAI rakensi 27.11.2026 Clauden kanssa Sivutarkastaja-verkkopalvelun, joka tarkastaa minkä tahansa julkisen verkkosivun tekstien kontrastit WCAG-vaatimuksia vasten, ulkoasun värisokean silmin ja tekstin selkolukuisuuden sekä tallentaa jokaisen tarkastuksen arkistoon."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-4-tyokalut-ja-myynti-ai.jpg",
+        "local": "ads/2026-11-29-sivutarkastaja/source.jpg",
+        "alt": "Silmälasipäinen mies pitelee hehkuvaa työkalupakkia verstaassa, tietopilvi leijuu vieressä."
+      },
+      "creative": {
+        "kicker": "Saavutettavuus",
+        "headline": "Sivun saavutettavuus yhdellä osoitteella",
+        "sub": "Kontrastit, värisokea näkymä ja selkolukuisuus samalla tarkastuksella.",
+        "cta": "Lue, miten se toimii"
+      },
+      "facebook": {
+        "primary_text": "Verkkosivun saavutettavuus yhdellä osoitteella: Sivutarkastaja tarkastaa julkisen verkkosivun kontrastit, värisokean näkymän ja selkolukuisuuden. 🔍\n\nRakensin palvelun Clauden kanssa keskustelemalla: koodin, julkaisun pilveen ja tietokannan. Tekstien kontrasteja verrataan WCAG-vaatimuksiin, ja tarkastuksesta saa konkreettiset korjausehdotukset.\n\nJokainen tarkastus tallentuu arkistoon, joten näkee, paraneeko sivu korjausten jälkeen.\n\nLue LohiAI-sivuston Projektit-sivulta, miten Sivutarkastaja toimii. 👇",
+        "headline": "Verkkosivun saavutettavuus näkyväksi",
+        "description": "Projektit · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-sivutarkastaja-feed"
+      },
+      "instagram": {
+        "caption": "Verkkosivun saavutettavuus yhdellä osoitteella 🔍 Sivutarkastaja tarkastaa kontrastit, värisokean näkymän ja selkolukuisuuden.\n\nTekstien kontrasteja verrataan WCAG-vaatimuksiin, ja jokainen tarkastus tallentuu arkistoon vertailua varten. Koko palvelu tehtiin Clauden kanssa keskustelemalla.\n\nLue lisää LohiAI-sivuston Projektit-sivulta, linkki yllä.",
+        "hashtags": [
+          "saavutettavuus",
+          "wcag",
+          "verkkosivut",
+          "tekoäly",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-sivutarkastaja-feed"
+      },
+      "story": {
+        "headline": "Miltä verkkosivu näyttää värisokealle?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-sivutarkastaja-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-11-29-sivutarkastaja/facebook-1200x628.png",
+        "instagram": "ads/2026-11-29-sivutarkastaja/instagram-1080x1350.png",
+        "story": "ads/2026-11-29-sivutarkastaja/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (kontrastit WCAG-vaatimuksia vasten, värisokea näkymä, selkolukuisuus, korjausehdotukset, arkisto, tehty Clauden kanssa) löytyvät Projektit-sivulta ja aikajanan vaiheesta 14; ei 'paras'- tai takuuväitteitä, ei väitettä ilmaisuudesta"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Verkkopalvelu aikuisille sivuston ylläpitäjille"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude ja WCAG mainitaan kuvailevasti, ei kumppanuutta vihjaten"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Storyn kysymys koskee verkkosivua ('Miltä verkkosivu näyttää värisokealle?'), ei väitä lukijan olevan värisokea tai heikkonäköinen"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen kuvaus palvelusta; arkistovertailu kerrotaan ominaisuutena, ei tulosväitteenä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Projektit-sivulla on Sivutarkastajan kuvaus ja linkki palveluun; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 36 merkkiä; palvelu ja mitä se tarkastaa ensimmäisessä virkkeessä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Verkkosivun saavutettavuus' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-mainoskoneisto",
       "created_at": "2026-11-29T07:00:00+02:00",
       "topic": "Mainoskoneisto: tekoäly tekee mainossarjat sivuston sisällöistä",
