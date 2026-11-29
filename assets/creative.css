@@ -44,10 +44,11 @@
 .cr-st .cr-brand i{width:24px;height:24px}
 .cr-st .cr-kicker{font-size:26px;padding:12px 24px}
 .cr-st .cr-media{position:absolute;left:60px;top:380px;width:960px;height:536px;border-radius:36px;overflow:hidden;box-shadow:0 0 0 6px var(--c-orange)}
-.cr-st .cr-copy{position:absolute;left:60px;right:60px;top:990px}
+.cr-st .cr-stack{position:absolute;left:60px;right:60px;top:980px;bottom:340px;display:flex;flex-direction:column;gap:56px;overflow:hidden}
+.cr-st .cr-copy{flex:none}
 .cr-st .cr-head{font-size:112px}
 .cr-st .cr-sub{font-size:44px;margin-top:30px;color:var(--c-cream);opacity:.9}
-.cr-st .cr-teaser{position:absolute;left:60px;right:60px;top:1380px;display:flex;align-items:center;gap:28px;border:3px solid rgba(255,246,235,.35);border-radius:28px;padding:22px}
+.cr-st .cr-teaser{flex:none;display:flex;align-items:center;gap:28px;border:3px solid rgba(255,246,235,.35);border-radius:28px;padding:22px}
 .cr-st .cr-thumb{width:120px;height:150px;border-radius:14px;overflow:hidden;flex:none}
 .cr-st .cr-teaser span{display:block;font-size:28px;font-weight:600;color:var(--c-apricot)}
 .cr-st .cr-teaser b{display:block;font-size:40px;font-weight:800;letter-spacing:-.015em;line-height:1.15;margin-top:6px}

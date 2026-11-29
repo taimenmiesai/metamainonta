@@ -16,10 +16,18 @@
     if (format === 'story') return `<div class="cr cr-st"><div class="cr-glow"></div>
       <div class="cr-top"><div class="cr-brand"><i></i>${b}</div><span class="cr-kicker">${esc(c.kicker)}</span></div>
       <div class="cr-media">${img(s, base)}</div>
-      <div class="cr-copy"><h1 class="cr-head">${esc(s.story.headline)}</h1><p class="cr-sub">${esc(s.story.sub)}</p></div>
-      <div class="cr-teaser"><div class="cr-thumb">${img(s, base)}</div><div><span>${esc(s.story.teaser || 'Uusi julkaisu')} · @${esc(brand.handle)}</span><b>${esc(c.headline)}</b></div></div>
+      <div class="cr-stack"><div class="cr-copy"><h1 class="cr-head">${esc(s.story.headline)}</h1><p class="cr-sub">${esc(s.story.sub)}</p></div>
+      <div class="cr-teaser"><div class="cr-thumb">${img(s, base)}</div><div><span>${esc(s.story.teaser || 'Uusi julkaisu')} · @${esc(brand.handle)}</span><b>${esc(c.headline)}</b></div></div></div>
       </div>`;
     throw new Error('Tuntematon formaatti: ' + format);
   }
-  g.MetaCreative = { creative, esc, SIZES: { facebook: [1200, 628], instagram: [1080, 1350], story: [1080, 1920] } };
+  // Pienentää otsikoita, kunnes sisältö mahtuu alueelleen (ei päällekkäisyyksiä).
+  function fit(root) {
+    root.querySelectorAll('.cr-stack, .cr-copy, .cr-panel').forEach((box) => {
+      const h = box.querySelector('.cr-head'); if (!h) return;
+      let size = parseFloat(getComputedStyle(h).fontSize);
+      while (box.scrollHeight > box.clientHeight + 1 && size > 40) { size -= 4; h.style.fontSize = size + 'px'; }
+    });
+  }
+  g.MetaCreative = { fit, creative, esc, SIZES: { facebook: [1200, 628], instagram: [1080, 1350], story: [1080, 1920] } };
 })(typeof window !== 'undefined' ? window : globalThis);
