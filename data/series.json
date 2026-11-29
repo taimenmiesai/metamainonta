@@ -75,7 +75,11 @@
         "instagram": "ads/2026-11-29-search-console/instagram-1080x1350.png",
         "story": "ads/2026-11-29-search-console/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1bk95R62-PIiPHbdvmX01S4pcy5X_jHtd/view",
+        "instagram": "https://drive.google.com/file/d/1TNLTi3ktZBx1vX71TAXGwKtoQjYTGSUe/view",
+        "story": "https://drive.google.com/file/d/1NDct2FvDMEAP0l8ZHP7rzVPfi_7k13PA/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
