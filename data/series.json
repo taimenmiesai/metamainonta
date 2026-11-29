@@ -75,7 +75,11 @@
         "instagram": "ads/2026-11-29-sivutarkastaja/instagram-1080x1350.png",
         "story": "ads/2026-11-29-sivutarkastaja/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1QMnbjQ-kmlHfThNEXTJsJmikrox5yrnN/view",
+        "instagram": "https://drive.google.com/file/d/1S-mE0wmJDbbOWh5lAeViV52r1wjBez84/view",
+        "story": "https://drive.google.com/file/d/1H4e2rLsJpgGDUeh2V2i7PCdiSxLaGQpQ/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
