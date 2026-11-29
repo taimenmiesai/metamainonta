@@ -19,7 +19,7 @@ sivu näyttää, mitä Meta Marketing API:in lähetettäisiin.
 | `assets/creative.css`, `assets/creative.js` | Mainoskuvien visuaalinen tyyli ja asettelu |
 | `render.html`, `scripts/render.cjs` | Renderöi mainoskuvat PNG:ksi Playwrightilla |
 | `ads/<sarja-id>/` | Lähdekuva ja renderöidyt mainoskuvat |
-| `.github/workflows/render-and-deploy.yml` | Joka pushilla: lataa WP-kuvat, renderöi, tallentaa ja julkaisee sivun |
+| `.github/workflows/render.yml` | Joka pushilla: lataa WP-kuvat, renderöi ja tallentaa ne; GitHub Pages julkaisee main-haaran |
 | `AUTOMAATIO.md` | Päivittäisen mainossarjan ohje |
 
 ## Visuaalinen tyyli
