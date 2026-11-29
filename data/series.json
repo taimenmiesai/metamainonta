@@ -76,7 +76,11 @@
         "instagram": "ads/2026-11-29-mainoskoneisto/instagram-1080x1350.png",
         "story": "ads/2026-11-29-mainoskoneisto/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1OnWJ4n8t--DbpWqiqJP3wQP02Hj3rwAA/view",
+        "instagram": "https://drive.google.com/file/d/15zZyrS1X-ZR5I6nt83KMjZNKrw3KbhJ1/view",
+        "story": "https://drive.google.com/file/d/1dBdfk--Qbk9NPUFBFG84_93nShOZUuNc/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
