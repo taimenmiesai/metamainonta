@@ -222,7 +222,7 @@ function render(data) {
   </article>`;
   }).join('');
 }
-fetch('data/series.json', { cache: 'no-store' }).then((r) => r.json()).then(render)
+fetch('data/series.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => { render(d); const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); })
   .catch(() => { document.getElementById('feed').innerHTML = '<p class="empty">Mainossarjoja ei saatu ladattua. Päivitä sivu hetken kuluttua.</p>'; });
 </script>
 </body>

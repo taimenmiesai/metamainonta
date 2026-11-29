@@ -38,5 +38,6 @@ jobs:
           git add ads assets
           if git diff --cached --quiet; then echo "Ei uusia kuvia."; exit 0; fi
           git commit -m "Renderöi mainoskuvat [skip ci]"
+          git pull --rebase origin main
           git push
 

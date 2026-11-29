@@ -1,6 +1,6 @@
-# Päivittäinen mainossarja
+# Ajastettu mainossarja
 
-Ajastettu tehtävä tekee kerran päivässä yhden uuden mainossarjan. Vaiheet:
+Ajastettu tehtävä tekee joka kolmas päivä klo 6.51 (Suomen aikaa) yhden uuden mainossarjan ja lähettää siitä sähköpostin. Uusin sarja näkyy sivulla aina ylimpänä. Vaiheet:
 
 1. **Valitse aihe.** Hae LohiAI-sivuston (WordPress, site 258973230) sisällöt: aikajana (sivu 6),
    Projektit, Liitännäiset, Minusta ja julkaistut artikkelit. Valitse aihe, jota `data/series.json`
