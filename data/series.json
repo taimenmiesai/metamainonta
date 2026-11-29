@@ -7,7 +7,8 @@
     "avatar": {
       "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/footer-hahmo-ai.jpg",
       "local": "assets/avatar.jpg"
-    }
+    },
+    "drive_folder": "https://drive.google.com/drive/folders/1-lb2w2Yt6C6BorRkq0vp896dDee10oi-"
   },
   "series": [
     {
@@ -24,7 +25,11 @@
       "key_message": "Tekoälyagentti tarkistaa kilpailijoiden hinnat ja tekee mainokset valmiiksi joka aamu klo 6.",
       "seo": {
         "focus_keyword": "markkinoinnin automaatio tekoälyllä",
-        "secondary": ["tekoäly markkinoinnissa", "kilpailijoiden hintaseuranta", "Claude"]
+        "secondary": [
+          "tekoäly markkinoinnissa",
+          "kilpailijoiden hintaseuranta",
+          "Claude"
+        ]
       },
       "image": {
         "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-9-automaatiot-ai.jpg",
@@ -46,7 +51,14 @@
       },
       "instagram": {
         "caption": "Mainokset valmiina ennen aamukahvia ☕🤖\n\nTekoälyagentti herää joka aamu klo 6, vertaa kilpailijoiden hinnat ja tekee suurimmista eroista valmiit mainokset. Minä vain tarkistan ja hyväksyn.\n\nKoko tarina markkinoinnin automaatiosta tekoälyllä on aikajanalla. Linkki profiilissa.",
-        "hashtags": ["tekoäly", "markkinointi", "markkinoinninautomaatio", "tekoälymarkkinoinnissa", "verkkokauppa", "claude"],
+        "hashtags": [
+          "tekoäly",
+          "markkinointi",
+          "markkinoinninautomaatio",
+          "tekoälymarkkinoinnissa",
+          "verkkokauppa",
+          "claude"
+        ],
         "cta": "LEARN_MORE",
         "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-11-29-automaatiot-feed"
       },
@@ -62,7 +74,11 @@
         "instagram": "ads/2026-11-29-automaatiot/instagram-1080x1350.png",
         "story": "ads/2026-11-29-automaatiot/story-1080x1920.png"
       },
-      "drive": {}
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/197Bnud25MlDnRBPQaSog6eh_7t5vRBCX/view",
+        "instagram": "https://drive.google.com/file/d/1OaplCj62QCVyrcQB1kuM6w3LBaYzxjq_/view",
+        "story": "https://drive.google.com/file/d/1bibldUmytMCLIgbEAUb6uSJBr-E2_f8f/view"
+      }
     }
   ]
 }

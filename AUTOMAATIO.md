@@ -18,7 +18,7 @@ Ajastettu tehtävä tekee kerran päivässä yhden uuden mainossarjan. Vaiheet:
 6. **Push mainiin.** Lisää sarja `data/series.json`-tiedoston `series`-listaan ja pushaa. GitHub Actions
    lataa kuvat, renderöi PNG:t ja julkaisee sivun.
 7. **Drive.** Kun Actions on valmis, lataa PNG:t (raw.githubusercontent.com) ja tallenna ne
-   Google Driven kansioon **Metamainonta** nimellä `<id>_facebook.png` jne. Kirjaa linkit
+   Google Driven kansioon **Metamainonta** (id `1-lb2w2Yt6C6BorRkq0vp896dDee10oi-`) nimellä `<id>_facebook.png` jne. Kirjaa linkit
    sarjan `drive`-kenttään ja pushaa.
 
 Ei koskaan oikeaa julkaisua Metaan.
