@@ -15,11 +15,11 @@
 
 /* Facebook 1200x628: kuva koko alalla, viesti vasemmalla tumman liukuvärin päällä */
 .cr-fb{width:1200px;height:628px;background:var(--c-ink)}
-.cr-fb .cr-media{position:absolute;inset:0}
-.cr-fb .cr-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,35,30,.94) 0%,rgba(33,35,30,.82) 40%,rgba(33,35,30,0) 72%)}
-.cr-fb .cr-copy{position:absolute;left:64px;top:64px;bottom:64px;width:600px;display:flex;flex-direction:column}
+.cr-fb .cr-media{position:absolute;top:0;bottom:0;right:0;left:440px}
+.cr-fb .cr-shade{position:absolute;inset:0;background:linear-gradient(90deg,#21231E 0%,#21231E 440px,rgba(33,35,30,0) 600px)}
+.cr-fb .cr-copy{position:absolute;left:56px;top:56px;bottom:56px;width:500px;display:flex;flex-direction:column}
 .cr-fb .cr-kicker{font-size:20px;padding:10px 20px;align-self:flex-start}
-.cr-fb .cr-head{color:var(--c-white);font-size:68px;margin-top:28px}
+.cr-fb .cr-head{color:var(--c-white);font-size:64px;margin-top:28px}
 .cr-fb .cr-sub{color:var(--c-cream);font-size:26px;margin-top:22px;opacity:.92}
 .cr-fb .cr-brand{margin-top:auto;color:var(--c-white);font-size:26px;gap:12px}
 .cr-fb .cr-brand i{width:18px;height:18px}
