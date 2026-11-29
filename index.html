@@ -90,8 +90,17 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 @media (prefers-reduced-motion: reduce){.st-bar i{animation:none;width:40%}}
 .st-head{position:absolute;left:12px;right:12px;top:22px;display:flex;align-items:center;gap:8px;color:#fff;font-size:13px;font-weight:600;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.4)}
 .st-head img{width:28px;height:28px;border-radius:50%;object-fit:cover}
-.st-tap{position:absolute;left:5.5%;top:73%;width:47%;height:9%;z-index:3;border:0;background:transparent;cursor:pointer;border-radius:12px}
-.st-tap:hover{background:rgba(255,255,255,.12)}
+.st-cta{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:3;border:0;background:#fff;color:#050505;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.st-cta:hover{background:#f0f0f0}
+.ai-tag{font-size:12px;color:#65676b}
+.checks{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.checks h3{margin:0 0 10px;font-size:16px}
+.checks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px 20px}
+.checks li{font-size:14px;display:flex;gap:8px}
+.checks li .ok{color:#2e7d32;font-weight:800}
+.checks li .no{color:#c62828;font-weight:800}
+.checks li small{display:block;color:var(--muted)}
+.checks .area{font-weight:700}
 .st-hint{text-align:center;font-size:13px;color:var(--muted);margin:10px 0 0}
 details.api{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
 details.api summary{cursor:pointer;font-weight:700}
@@ -146,7 +155,7 @@ function avatar(b) { return `<img class="m-ava" src="${esc(b.avatar.local)}" one
 function fb(s, b) {
   const p = s.facebook;
   return `<div class="mock" id="fb-${esc(s.id)}">
-    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.name)}</div><div class="m-meta">Sponsoroitu · 🌐</div></div></div>
+    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.name)}</div><div class="m-meta">Sponsoroitu · 🌐${s.ai_generated_image ? ' · <span class="ai-tag">Tekoälyllä tehty kuva</span>' : ''}</div></div></div>
     <div class="m-text clamp">${esc(p.primary_text)}</div><button class="more" type="button" onclick="this.previousElementSibling.classList.toggle('clamp');this.textContent=this.textContent==='Näytä lisää'?'Näytä vähemmän':'Näytä lisää'">Näytä lisää</button>
     ${media(s, 'facebook', b)}
     <div class="fb-link"><div class="t"><div class="d">${esc(host(p.url))}</div><div class="h">${esc(p.headline)}</div><div class="s">${esc(p.description)}</div></div>
@@ -156,7 +165,7 @@ function fb(s, b) {
 function ig(s, b) {
   const p = s.instagram;
   return `<div class="mock" id="ig-${esc(s.id)}">
-    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.handle)}</div><div class="m-meta">Sponsoroitu</div></div></div>
+    <div class="m-head">${avatar(b)}<div><div class="m-name">${esc(b.handle)}</div><div class="m-meta">Sponsoroitu${s.ai_generated_image ? ' · <span class="ai-tag">Tekoälyllä tehty kuva</span>' : ''}</div></div></div>
     ${media(s, 'instagram', b)}
     <a class="ig-cta" href="${esc(p.url)}" target="_blank" rel="noopener"><span>Lue lisää</span><span aria-hidden="true">›</span></a>
     <div class="ig-icons" aria-hidden="true">♡ 💬 ➤</div>
@@ -168,8 +177,8 @@ function story(s, b) {
     <div class="st-bar"><i></i></div>
     <div class="st-head"><img src="${esc(b.avatar.local)}" onerror="this.onerror=null;this.src='${esc(b.avatar.url)}'" alt="">${esc(b.handle)} · Sponsoroitu</div>
     ${media(s, 'story', b)}
-    <button class="st-tap" type="button" aria-label="${esc(s.story.sticker)}: siirry julkaisuun" onclick="goPost('${target}-${esc(s.id)}')"></button></div>
-    <p class="st-hint">Napauta tarraa: story vie julkaisuun.</p>`;
+    <button class="st-cta" type="button" onclick="goPost('${target}-${esc(s.id)}')">${esc(s.story.cta_hint || 'Lue lisää')}</button></div>
+    <p class="st-hint">Storyn Lue lisää -painike vie julkaisuun. Oikeassa Metassa painike avaa suoraan sivuston.</p>`;
 }
 function goPost(id) {
   const el = document.getElementById(id);
@@ -188,6 +197,10 @@ function apiPayload(s) {
       ad(`${s.id} – IG story`, 'instagram_story', 'story', s.story.url, { message: s.story.headline }),
     ],
   };
+}
+function checks(s) {
+  if (!s.compliance) return '';
+  return `<section class="checks"><h3>Tarkistukset: laki, Metan ohjeet, haku ja tekoäly</h3><ul>${s.compliance.map((c) => `<li><span class="${c.ok ? 'ok' : 'no'}" aria-label="${c.ok ? 'kunnossa' : 'korjattava'}">${c.ok ? '✓' : '✕'}</span><div><span class="area">${esc(c.area)}:</span> ${esc(c.check)}<small>${esc(c.note)}</small></div></li>`).join('')}</ul></section>`;
 }
 function driveLinks(s) {
   const d = s.drive || {};
@@ -217,6 +230,7 @@ function render(data) {
     <div class="results" aria-label="Tulokset">
       <div><b>–</b>Näyttökerrat</div><div><b>–</b>Linkin klikkaukset</div><div><b>–</b>Sivun lataukset</div><div><b>–</b>Hinta / klikkaus</div>
     </div>
+    ${checks(s)}
     <details class="api"><summary>Mitä Metaan lähetettäisiin (simuloitu API-kutsu)</summary><pre>${esc(JSON.stringify(apiPayload(s), null, 2))}</pre>
       <p>Tulokset täyttyvät vasta, kun Meta-yhteys kytketään päälle.</p></details>
   </article>`;

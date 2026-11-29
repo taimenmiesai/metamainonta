@@ -17,7 +17,8 @@
       <div class="cr-top"><div class="cr-brand"><i></i>${b}</div><span class="cr-kicker">${esc(c.kicker)}</span></div>
       <div class="cr-media">${img(s, base)}</div>
       <div class="cr-copy"><h1 class="cr-head">${esc(s.story.headline)}</h1><p class="cr-sub">${esc(s.story.sub)}</p></div>
-      <div class="cr-sticker"><div class="cr-thumb">${img(s, base)}</div><div><b>${esc(s.story.sticker)}</b><span>@${esc(brand.handle)} · uusi julkaisu</span></div><div class="cr-arrow">→</div></div></div>`;
+      <div class="cr-teaser"><div class="cr-thumb">${img(s, base)}</div><div><span>${esc(s.story.teaser || 'Uusi julkaisu')} · @${esc(brand.handle)}</span><b>${esc(c.headline)}</b></div></div>
+      </div>`;
     throw new Error('Tuntematon formaatti: ' + format);
   }
   g.MetaCreative = { creative, esc, SIZES: { facebook: [1200, 628], instagram: [1080, 1350], story: [1080, 1920] } };
