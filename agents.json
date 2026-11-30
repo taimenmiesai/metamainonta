@@ -1,18 +1,67 @@
 [
- {"id":"sherlock","img":"src/sherlock.webp","accent":"#F57C00",
-  "hello":"Hei, olen Sherlock.","role":"LohiAI:n kilpailijaseuranta-agentti",
-  "origin":"Nimeni on kunnianosoitus Sherlock Holmesille: huomaan pienetkin muutokset.",
-  "steps":["Seuraan kilpailijoiden tuotteita, hintoja ja kampanjoita","Huomaan muutokset, kuten uuden alennuksen","Kokoan havainnot vertailuksi päätösten tueksi"]},
- {"id":"john-dalton","img":"src/john-dalton.webp","accent":"#F57C00",
-  "hello":"Hei, olen John Dalton.","role":"LohiAI:n sivutarkastaja-agentti",
-  "origin":"Kaimani kuvasi värisokeuden tieteellisesti vuonna 1794.",
-  "steps":["Mittaan tekstin kontrastin WCAG-ohjeita vasten","Näytän sivun niin kuin värisokea sen näkee","Arvioin luettavuuden ja annan tarkistuslistan"]},
- {"id":"tove","img":"src/tove.webp","accent":"#F57C00",
-  "hello":"Hei, olen Tove.","role":"LohiAI:n WordPress-agentti",
-  "origin":"Nimeni on kunnianosoitus Tove Janssonille, joka kirjoitti ja kuvitti omat tarinansa.",
-  "steps":["Rakennan sivuston asettelut, tekstit ja kuvat","Ylläpidän aikajanaa ja projektisivuja","Mitään ei julkaista ilman hyväksyntää"]},
- {"id":"zuckerberg","img":"src/zuckerberg.webp","accent":"#F57C00",
-  "hello":"Hei, olen Zuckerberg.","role":"LohiAI:n somemainonta-agentti",
-  "origin":"Nimi on leikillinen viittaus. En ole Metan tai Mark Zuckerbergin tekemä tai hyväksymä.",
-  "steps":["Muutan sivuston sisällöt Facebook- ja Instagram-postauksiksi sekä storyiksi","Suunnittelen mainossarjat, jotka ohjaavat lukijat sivustolle","Toimin simulaatiotilassa: mitään ei julkaista oikeasti"]}
+ {
+  "id": "sherlock",
+  "img": "src/sherlock.webp",
+  "accent": "#F57C00",
+  "hello": "Hei, olen Sherlock.",
+  "role": "LohiAI:n kilpailijaseuranta-agentti",
+  "origin": "Nimeni on kunnianosoitus Sherlock Holmesille: huomaan pienetkin muutokset.",
+  "steps": [
+   "Seuraan kilpailijoiden tuotteita, hintoja ja kampanjoita",
+   "Huomaan muutokset, kuten uuden alennuksen",
+   "Kokoan havainnot vertailuksi päätösten tueksi"
+  ]
+ },
+ {
+  "id": "john-dalton",
+  "img": "src/john-dalton.webp",
+  "accent": "#F57C00",
+  "hello": "Hei, olen John Dalton.",
+  "role": "LohiAI:n sivutarkastaja-agentti",
+  "origin": "Kaimani kuvasi värisokeuden tieteellisesti vuonna 1794.",
+  "steps": [
+   "Mittaan tekstin kontrastin WCAG-ohjeita vasten",
+   "Näytän sivun niin kuin värisokea sen näkee",
+   "Arvioin luettavuuden ja annan tarkistuslistan"
+  ]
+ },
+ {
+  "id": "tove",
+  "img": "src/tove.webp",
+  "accent": "#F57C00",
+  "hello": "Hei, olen Tove.",
+  "role": "LohiAI:n WordPress-agentti",
+  "origin": "Nimeni on kunnianosoitus Tove Janssonille, joka kirjoitti ja kuvitti omat tarinansa.",
+  "steps": [
+   "Rakennan sivuston asettelut, tekstit ja kuvat",
+   "Ylläpidän aikajanaa ja projektisivuja",
+   "Mitään ei julkaista ilman hyväksyntää"
+  ]
+ },
+ {
+  "id": "zuckerberg",
+  "img": "src/zuckerberg.webp",
+  "accent": "#F57C00",
+  "hello": "Hei, olen Zuckerberg.",
+  "role": "LohiAI:n somemainonta-agentti",
+  "origin": "Nimi on leikillinen viittaus. En ole Metan tai Mark Zuckerbergin tekemä tai hyväksymä.",
+  "steps": [
+   "Muutan sivuston sisällöt Facebook- ja Instagram-postauksiksi sekä storyiksi",
+   "Suunnittelen mainossarjat, jotka ohjaavat lukijat sivustolle",
+   "Toimin simulaatiotilassa: mitään ei julkaista oikeasti"
+  ]
+ },
+ {
+  "id": "stefu",
+  "img": "src/stefu.webp",
+  "accent": "#F57C00",
+  "hello": "Hei, olen Stefu.",
+  "role": "LohiAI:n Custobar-agentti",
+  "origin": "Nimeni tulee Stefan Melanderilta, jonka kanssa Custobar-töitä on tehty yli 10 vuotta.",
+  "steps": [
+   "Rakennan Custobarin sähköpostikampanjat ja asiakassegmentit",
+   "Pidän suostumus- ja tilausprosessit kunnossa",
+   "Viesti lähtee vain niille, jotka ovat antaneet siihen luvan"
+  ]
+ }
 ]

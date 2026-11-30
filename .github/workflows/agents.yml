@@ -13,7 +13,7 @@ jobs:
       - name: Lataa kuvat
         run: |
           mkdir -p src
-          for a in sherlock john-dalton tove zuckerberg; do
+          for a in sherlock john-dalton tove zuckerberg stefu; do
             curl -fsSL -o src/$a.webp "https://lohiai.wordpress.com/wp-content/uploads/2026/11/agentti-$a.webp"
           done
           ls -la src
