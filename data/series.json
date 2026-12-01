@@ -12,6 +12,165 @@
   },
   "series": [
     {
+      "id": "2026-12-01-kokoaja",
+      "created_at": "2026-12-01T06:51:45+02:00",
+      "topic": "Kokoaja: kolme tekoälyagenttia tekee sivuston osoitteesta kampanjarakenteen, Meta-mainokset ja Custobar-uutiskirjeen tarkistettavaksi",
+      "source": {
+        "title": "Projektit · Kokoaja",
+        "url": "https://lohiai.wordpress.com/projektit/kokoaja/",
+        "wp_page_id": 210,
+        "section": "Kokoaja (projekti 12)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Kokoaja tekee pelkästä sivuston osoitteesta kampanjarakenteen, Meta-mainokset ja uutiskirjeen, ja kaikki jää ihmisen tarkistettavaksi.",
+      "seo": {
+        "focus_keyword": "tekoälyagentit markkinoinnissa",
+        "secondary": [
+          "kampanja tekoälyllä",
+          "Meta-mainokset tekoälyllä",
+          "uutiskirje tekoälyllä"
+        ],
+        "ai_summary": "LohiAI:n Kokoaja on 1.12.2026 valmistunut tekoälytyökalu, jossa kolme tekoälyagenttia tekee pelkästä sivuston osoitteesta kampanjarakenteen, Meta-mainokset ja Custobar-uutiskirjeen sivuston omalla ilmeellä tarkistettavaksi ilman julkaisua."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-1-claude-pro-ai-v2.jpg",
+        "local": "ads/2026-12-01-kokoaja/source.jpg",
+        "alt": "Silmälasipäinen mies vihreässä lippalakissa vilkuttaa, kun hymyilevä tietopilvi ilmestyy kultaisten kipinöiden keskeltä aamunkoitossa."
+      },
+      "creative": {
+        "kicker": "Projektit · Kokoaja",
+        "headline": "Kampanjapaketti yhdestä osoitteesta",
+        "sub": "Kolme tekoälyagenttia, kaikki jää tarkistettavaksi.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Tekoälyagentit markkinoinnissa: LohiAI:n Kokoaja tekee sivuston osoitteesta kampanjan, Meta-mainokset ja uutiskirjeen. 🧩\n\nAlkuun tarvitaan vain sivuston osoite. Agentit poimivat sivustolta sisällön ja ilmeen itse: yksi tekee kampanjarakenteen, toinen Meta-mainokset ja kolmas Custobar-uutiskirjeen sivuston omalla ilmeellä.\n\nMitään ei julkaista automaattisesti. Kaikki jää tarkistettavaksi, ja julkaisupäätöksen tekee ihminen. Kokoaja on tekijän omassa käytössä.\n\nLue LohiAI-sivustolta, miten Kokoaja toimii. 👇",
+        "headline": "Tekoälyagentit markkinoinnissa",
+        "description": "Projektit · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kokoaja/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-01-kokoaja-feed"
+      },
+      "instagram": {
+        "caption": "Tekoälyagentit markkinoinnissa: Kokoaja tekee pelkästä sivuston osoitteesta kampanjarakenteen, Meta-mainokset ja uutiskirjeen 🧩\n\nKolme agenttia poimii sivustolta sisällön ja ilmeen itse. Mitään ei julkaista, vaan kaikki jää ihmisen tarkistettavaksi.\n\nLue LohiAI-sivustolta, miten Kokoaja toimii, linkki yllä.",
+        "hashtags": [
+          "tekoälyagentit",
+          "tekoäly",
+          "markkinointi",
+          "uutiskirje",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kokoaja/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-01-kokoaja-feed"
+      },
+      "story": {
+        "headline": "Mitä yhdestä osoitteesta syntyy?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/kokoaja/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-01-kokoaja-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-01-kokoaja/facebook-1200x628.png",
+        "instagram": "ads/2026-12-01-kokoaja/instagram-1080x1350.png",
+        "story": "ads/2026-12-01-kokoaja/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (pelkkä sivuston osoite riittää, kolme agenttia, kampanjarakenne, Meta-mainokset, Custobar-uutiskirje sivuston omalla ilmeellä, agentit poimivat sisällön ja ilmeen itse, mitään ei julkaista, ihminen tekee julkaisupäätöksen, omassa käytössä, valmistui 1.12.2026) löytyvät Kokoaja-sivulta; ei 'paras'- tai takuuväitteitä. Mainos kertoo, että työkalu on tekijän omassa käytössä, joten se ei lupaa lukijalle kokeilumahdollisuutta"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Sisältö markkinoinnin työkaluista aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Meta, Custobar ja Claude mainitaan vain kuvailevasti; agenttien lempinimiä (mm. 'Zuckerberg') ei käytetä mainoksessa, jottei synny vaikutelmaa Metan tai henkilön osallisuudesta"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Storyn kysymys koskee työkalua ('Mitä yhdestä osoitteesta syntyy?'), ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen kuvaus työkalun toiminnasta"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Kokoaja-projektisivu kertoo agenttien tuotokset ja sen, ettei mitään julkaista; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 30 merkkiä; ensimmäinen virke 118 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Tekoälyagentit markkinoinnissa' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-search-console",
       "created_at": "2026-11-29T07:57:00+02:00",
       "topic": "Sivusto Googlen hakuun: LohiAI-sivusto kytkettiin Google Search Consoleen Clauden avulla",
