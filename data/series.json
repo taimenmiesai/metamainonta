@@ -75,7 +75,11 @@
         "instagram": "ads/2026-12-01-kokoaja/instagram-1080x1350.png",
         "story": "ads/2026-12-01-kokoaja/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1BGvQkLfjlL4elTI8ba5kGMqoQJGmPCQv/view",
+        "instagram": "https://drive.google.com/file/d/1DlSvgRyUYKDo8_-xndbJyMVDEMa5HMeC/view",
+        "story": "https://drive.google.com/file/d/1uvf8AXILGiZ4PXHY32bI7UY07sHPWAuL/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
