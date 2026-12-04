@@ -12,6 +12,165 @@
   },
   "series": [
     {
+      "id": "2026-12-04-viikkokirjeet",
+      "created_at": "2026-12-04T18:01:24+02:00",
+      "topic": "LohiAI-viikkokirjeet: tekoäly tekee joka viikko sivuston sisällöstä uutiskirjeen, joka siirtyy Custobariin yhdellä painalluksella",
+      "source": {
+        "title": "Projektit · LohiAI-viikkokirjeet",
+        "url": "https://lohiai.wordpress.com/projektit/viikkokirjeet/",
+        "wp_page_id": 211,
+        "section": "LohiAI-viikkokirjeet (projekti 13)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Tekoäly tekee LohiAI-sivuston sisällöstä joka viikko uutiskirjeen, joka siirtyy Custobariin yhdellä painalluksella.",
+      "seo": {
+        "focus_keyword": "uutiskirje tekoälyllä",
+        "secondary": [
+          "viikkokirje",
+          "Custobar-uutiskirje",
+          "uutiskirjeen automaatio"
+        ],
+        "ai_summary": "LohiAI-viikkokirjeet on 1.12.2026 käyttöön otettu projekti, jossa tekoäly tekee lohiai.wordpress.com-sivuston sisällöstä kerran viikossa uutiskirjeen, jonka HTML, otsikko, esikatseluteksti ja tekstiversio siirtyvät Custobariin yhdellä painalluksella."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-9-automaatiot-ai.jpg",
+        "local": "ads/2026-12-04-viikkokirjeet/source.jpg",
+        "alt": "Silmälasipäinen mies juo aamukahvia, kun tietopilvi ohjaa ympärillä pyöriviä rattaita ja lentäviä kirjekuoria."
+      },
+      "creative": {
+        "kicker": "Projektit · Viikkokirjeet",
+        "headline": "Uutiskirje valmiina joka viikko",
+        "sub": "Tekoäly kokoaa sen sivuston sisällöstä.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Uutiskirje tekoälyllä: LohiAI:n viikkokirje syntyy sivuston sisällöstä ja siirtyy Custobariin yhdellä painalluksella. ✉️\n\nTekoäly kokoaa kirjeen viikon aikana sivustolle tulleesta sisällöstä. Otsikko, esikatseluteksti ja tekstiversio ovat valmiina, ja pääkuvaksi tulee viikon mainoskuva.\n\nKirje tarkastetaan ennen lähetystä, ja kaikki kirjeet tallentuvat arkistoon.\n\nLue LohiAI-sivustolta, miten viikkokirje syntyy. 👇",
+        "headline": "Uutiskirje tekoälyllä joka viikko",
+        "description": "Projektit · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/viikkokirjeet/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-04-viikkokirjeet-feed"
+      },
+      "instagram": {
+        "caption": "Uutiskirje tekoälyllä: LohiAI-viikkokirjeet syntyvät joka viikko sivuston sisällöstä ✉️\n\nHTML, otsikko, esikatseluteksti ja tekstiversio siirtyvät Custobariin yhdellä painalluksella. Kirje tarkastetaan ennen lähetystä.\n\nLue LohiAI-sivustolta, miten viikkokirje syntyy, linkki yllä.",
+        "hashtags": [
+          "uutiskirje",
+          "tekoäly",
+          "markkinoinninautomaatio",
+          "sähköpostimarkkinointi",
+          "custobar"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/viikkokirjeet/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-04-viikkokirjeet-feed"
+      },
+      "story": {
+        "headline": "Miten viikkokirje syntyy?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/viikkokirjeet/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-04-viikkokirjeet-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-04-viikkokirjeet/facebook-1200x628.png",
+        "instagram": "ads/2026-12-04-viikkokirjeet/instagram-1080x1350.png",
+        "story": "ads/2026-12-04-viikkokirjeet/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (tekoäly tekee kirjeen joka viikko sivuston sisällöstä, siirto Custobariin yhdellä painalluksella, otsikko/esikatseluteksti/tekstiversio valmiina, pääkuvana viikon mainoskuva, tarkastus ennen lähetystä, arkisto, lisätty 1.12.2026) löytyvät LohiAI-viikkokirjeet-sivulta; ei 'paras'- tai takuuväitteitä"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Sisältö markkinoinnin työkaluista aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Custobar mainitaan vain kuvailevasti kohdealustana, ei kumppanuutta vihjaten"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Storyn kysymys koskee viikkokirjettä ('Miten viikkokirje syntyy?'), ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen kuvaus uutiskirjeen tekotavasta"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "LohiAI-viikkokirjeet-projektisivu kertoo kirjeen syntyvaiheet ja Custobar-siirron; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 33 merkkiä; ensimmäinen virke 117 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Uutiskirje tekoälyllä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-kokoaja",
       "created_at": "2026-12-01T06:51:45+02:00",
       "topic": "Kokoaja: kolme tekoälyagenttia tekee sivuston osoitteesta kampanjarakenteen, Meta-mainokset ja Custobar-uutiskirjeen tarkistettavaksi",
