@@ -75,7 +75,11 @@
         "instagram": "ads/2026-12-04-viikkokirjeet/instagram-1080x1350.png",
         "story": "ads/2026-12-04-viikkokirjeet/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1FhjtCQqej9iNIFxfuNRDTSINPWeVsOmX/view",
+        "instagram": "https://drive.google.com/file/d/1dAHLsRgDbD2WkgJLUtrsjN0RA43MsI0D/view",
+        "story": "https://drive.google.com/file/d/1FuPLBkvL5Fahb6x3LLkQcwa-WUU2_WG4/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
