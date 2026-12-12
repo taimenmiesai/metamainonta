@@ -76,7 +76,11 @@
         "instagram": "ads/2026-12-12-minusta/instagram-1080x1350.png",
         "story": "ads/2026-12-12-minusta/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1d2JWh2Vi2OesRZoRxUXHQIR7UpD-E0vf/view",
+        "instagram": "https://drive.google.com/file/d/1H4JXlUbpwWgtKvyABCg0OZCOVk_OznpA/view",
+        "story": "https://drive.google.com/file/d/1hyM4MIDuF_KB8F3oQQFL0bEgd1oDPP8L/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
