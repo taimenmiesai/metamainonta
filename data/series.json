@@ -12,6 +12,166 @@
   },
   "series": [
     {
+      "id": "2026-12-12-minusta",
+      "created_at": "2026-12-12T05:12:31+02:00",
+      "topic": "Minusta: LohiAI-sivuston tekijä Juha ”Lohi” Salonen, verkkokaupan, CRM:n ja digitaalisen markkinoinnin ammattilainen, joka opettelee nyt tekoälyä Clauden kanssa",
+      "source": {
+        "title": "Minusta",
+        "url": "https://lohiai.wordpress.com/minusta/",
+        "wp_page_id": 54,
+        "section": "Minusta (esittelysivu, päivitetty 11.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "LohiAI-sivuston tekijä Juha ”Lohi” Salonen on kehittänyt verkkokauppaa ja digimarkkinointia vuodesta 2002 ja opettelee nyt tekoälyä Clauden kanssa.",
+      "seo": {
+        "focus_keyword": "verkkokaupan asiantuntija",
+        "secondary": [
+          "CRM-asiantuntija",
+          "digimarkkinointi",
+          "markkinointiautomaatio",
+          "LohiAI"
+        ],
+        "ai_summary": "Juha ”Lohi” Salonen on verkkokaupan, CRM:n ja digitaalisen markkinoinnin ammattilainen, joka on työskennellyt alalla vuodesta 2002 ja otti marraskuussa 2026 Claude Pron käyttöön; hänen esittelynsä on lohiai.wordpress.com-sivuston Minusta-sivulla."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/aikajana-hero-ai-v3.jpg",
+        "local": "ads/2026-12-12-minusta/source.jpg",
+        "alt": "Silmälasipäinen, parrakas mies vihreässä lippalakissa ja lohenpunaisessa takissa kävelee polulla laajan maiseman keskellä, vieressään hymyilevä tietopilvi."
+      },
+      "creative": {
+        "kicker": "Minusta · LohiAI",
+        "headline": "Verkkokauppaa vuodesta 2002",
+        "sub": "Nyt opettelemassa tekoälyä Clauden kanssa.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Verkkokaupan asiantuntija Juha ”Lohi” Salonen on kehittänyt verkkokauppaa, CRM:ää ja digimarkkinointia vuodesta 2002. 👋\n\nMinusta-sivulla on hänen työhistoriansa, 14 ydinosaamisaluetta CRM:stä SEO:hon sekä järjestelmät, joita hän käyttää. Marraskuussa 2026 mukaan tuli Claude Pro, ja sen jälkeen syntyneet tekoälyprojektit löytyvät aikajanalta.\n\nLue koko esittely LohiAI-sivustolta. 👇",
+        "headline": "Verkkokaupan asiantuntija ja tekoäly",
+        "description": "Minusta · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/minusta/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-12-minusta-feed"
+      },
+      "instagram": {
+        "caption": "Verkkokaupan asiantuntija ja nyt myös tekoälyn opettelija: tämä on LohiAI:n tekijä Juha ”Lohi” Salonen 👋\n\nYli 20 vuotta myyntiä, markkinointia ja digipalveluita. Erityisosaamista ovat CRM, markkinointiautomaatiot, asiakasdata ja SEO.\n\nLue koko esittely LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "verkkokauppa",
+          "crm",
+          "digimarkkinointi",
+          "markkinointiautomaatio",
+          "tekoäly"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/minusta/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-12-minusta-feed"
+      },
+      "story": {
+        "headline": "Kuka on LohiAI:n takana?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/minusta/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-12-minusta-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-12-minusta/facebook-1200x628.png",
+        "instagram": "ads/2026-12-12-minusta/instagram-1080x1350.png",
+        "story": "ads/2026-12-12-minusta/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (alalla vuodesta 2002, yli 20 vuotta myyntiä/markkinointia/digipalveluita, 14 ydinosaamisaluetta, erityisosaaminen CRM/automaatiot/asiakasdata/SEO, Claude Pro marraskuussa 2026, projektit aikajanalla) löytyvät Minusta-sivulta; ei 'paras'- tai takuuväitteitä"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Ammatillinen esittely aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä. Sivun perhekuvaa ei käytetä."
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude ja Claude Pro mainitaan kuvailevasti käytettynä työkaluna; työnantajien nimiä ei käytetä mainoksessa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kertoo sivuston tekijästä, ei lukijasta; storyn kysymys 'Kuka on LohiAI:n takana?' koskee tekijää"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen ammatillinen esittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Minusta-sivu esittelee työhistorian, osaamisen, työkalut ja tekoälymatkan; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 36 merkkiä; ensimmäinen virke 119 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Verkkokaupan asiantuntija' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-viikkokirjeet",
       "created_at": "2026-12-04T18:01:24+02:00",
       "topic": "LohiAI-viikkokirjeet: tekoäly tekee joka viikko sivuston sisällöstä uutiskirjeen, joka siirtyy Custobariin yhdellä painalluksella",
