@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-13-kilpailijavertailu",
+      "created_at": "2026-12-13T06:51:58+02:00",
+      "topic": "Kilpailijavertailu: LohiAI:n ja Clauden tekemä verkkosivu, joka vertailee toimialan kilpailijoiden tarjontaa, hinnoittelua ja vahvuuksia, ja Sherlock-agentti, joka seuraa muutoksia",
+      "source": {
+        "title": "Kilpailijavertailu",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/",
+        "wp_page_id": 201,
+        "section": "Kilpailijavertailu (projekti 02, päivitetty 4.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "LohiAI:n ja Clauden tekemä kilpailijavertailu kokoaa toimialan tarjonnan, hinnoittelun ja vahvuudet yhteen näkymään päätöksenteon tueksi.",
+      "seo": {
+        "focus_keyword": "kilpailijavertailu tekoälyllä",
+        "secondary": [
+          "kilpailija-analyysi",
+          "markkina-analyysi",
+          "hintaseuranta",
+          "Claude",
+          "LohiAI"
+        ],
+        "ai_summary": "Kilpailijavertailu on LohiAI:n ja Claude-tekoälyn tekemä, GitHub Pagesissa julkaistu verkkosivu, joka vertailee toimialan kilpailijoiden tarjontaa, hinnoittelua ja vahvuuksia, ja sen esittely on lohiai.wordpress.com-sivuston Projektit-osiossa (projekti 02)."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-8-data-ja-asiakasstrategia-ai.jpg",
+        "local": "ads/2026-12-13-kilpailijavertailu/source.jpg",
+        "alt": "Silmälasipäinen mies ja tietopilvi järjestävät hehkuvia datapisteitä kaavioiksi iltamaiseman keskellä."
+      },
+      "creative": {
+        "kicker": "Projekti 02 · LohiAI",
+        "headline": "Koko toimiala yhdessä näkymässä",
+        "sub": "Tarjonta, hinnat ja vahvuudet rinnakkain.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Kilpailijavertailu tekoälyllä kokoaa toimialan toimijat yhteen näkymään: tarjonta, hinnoittelu ja vahvuudet rinnakkain. 🔍\n\nLohiAI teki vertailusivun yhdessä Clauden kanssa, ja työtä jatkaa Sherlock-agentti. Se seuraa kilpailijoiden tuotteita, hintoja ja kampanjoita ja huomaa muutokset, kuten uuden alennuksen.\n\nLue, miten kilpailijavertailu tehtiin, LohiAI-sivustolta. 👇",
+        "headline": "Kilpailijavertailu tekoälyllä",
+        "description": "Projekti 02 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-13-kilpailijavertailu-feed"
+      },
+      "instagram": {
+        "caption": "Kilpailijavertailu tekoälyllä: tarjonta, hinnoittelu ja vahvuudet samassa näkymässä 🔍\n\nTekoäly kokoaa hajallaan olevan tiedon yhteen ja jäsentää sen vertailukelpoiseksi, jolloin ihmisen aikaa jää johtopäätöksiin. Muutoksia seuraa Sherlock-agentti.\n\nLue koko projekti LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "kilpailijavertailu",
+          "markkinaanalyysi",
+          "tekoäly",
+          "claude",
+          "liiketoiminta"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-13-kilpailijavertailu-feed"
+      },
+      "story": {
+        "headline": "Miten koko toimiala mahtuu yhteen näkymään?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-13-kilpailijavertailu-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-13-kilpailijavertailu/facebook-1200x628.png",
+        "instagram": "ads/2026-12-13-kilpailijavertailu/instagram-1080x1350.png",
+        "story": "ads/2026-12-13-kilpailijavertailu/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (tarjonta/hinnoittelu/vahvuudet yhdessä näkymässä, tehty Clauden kanssa, julkaistu, Sherlock seuraa tuotteita, hintoja ja kampanjoita ja huomaa muutokset kuten uuden alennuksen, tekoäly kokoaa ja jäsentää tiedon, ihmisen aikaa jää johtopäätöksiin) löytyvät Kilpailijavertailu-sivulta; ei 'paras'- tai takuuväitteitä"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia; 'uusi alennus' on esimerkki Sherlockin havaitsemasta muutoksesta, ei tarjous"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Liiketoiminta-aihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude mainitaan kuvailevasti käytettynä työkaluna; kilpailijoita tai Sherlock Holmesia ei käytetä mainoksessa; ei kumppanuusvihjeitä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa projektia, ei lukijaa; storyn kysymys koskee vertailun toimintaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Kilpailijavertailu-sivu kertoo vertailun sisällön (tarjonta, hinnoittelu, vahvuudet) ja Sherlock-agentista; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 29 merkkiä; ensimmäinen virke 119 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Kilpailijavertailu tekoälyllä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-minusta",
       "created_at": "2026-12-12T05:12:31+02:00",
       "topic": "Minusta: LohiAI-sivuston tekijä Juha ”Lohi” Salonen, verkkokaupan, CRM:n ja digitaalisen markkinoinnin ammattilainen, joka opettelee nyt tekoälyä Clauden kanssa",
