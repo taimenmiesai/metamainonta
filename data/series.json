@@ -77,7 +77,11 @@
         "instagram": "ads/2026-12-13-kilpailijavertailu/instagram-1080x1350.png",
         "story": "ads/2026-12-13-kilpailijavertailu/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/19v7wmsuaOkyqqxaRwA8RblWNn9Aar5FO/view",
+        "instagram": "https://drive.google.com/file/d/1FS6L-tH5SbB80hWdakhp4WSEF3iTKE1I/view",
+        "story": "https://drive.google.com/file/d/1vcIYXh5qMuUrz6_y9hrNM0g5Jlo4P-_Q/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
