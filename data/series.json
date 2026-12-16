@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-16-blogger-mcp",
+      "created_at": "2026-12-16T06:51:51+02:00",
+      "topic": "Blogger MCP -liitäntä: LohiAI:n Clauden kanssa rakentama oma liitäntä, jonka kautta tekoäly lukee Taimenmies-blogia, kirjoittaa luonnoksia ja korjaa julkaistuja kirjoituksia varmuuskopion kanssa, mutta ei julkaise itse",
+      "source": {
+        "title": "Blogger MCP -liitäntä",
+        "url": "https://lohiai.wordpress.com/projektit/blogger-mcp-liitanta/",
+        "wp_page_id": 232,
+        "section": "Blogger MCP -liitäntä (projekti 14, valmistui 13.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "LohiAI:n oma Blogger MCP -liitäntä päästää tekoälyn lukemaan, luonnostelemaan ja korjaamaan blogia, mutta julkaisu jää aina ihmiselle ja jokaisesta muutoksesta jää varmuuskopio.",
+      "seo": {
+        "focus_keyword": "Blogger MCP -liitäntä",
+        "secondary": [
+          "MCP",
+          "Blogger tekoäly",
+          "Claude",
+          "oma liitäntä",
+          "LohiAI"
+        ],
+        "ai_summary": "Blogger MCP -liitäntä on LohiAI:n Claude-tekoälyn kanssa rakentama ja 13.12.2026 valmistunut oma MCP-liitäntä, jonka kautta tekoäly lukee Taimenmies-blogia, kirjoittaa luonnoksia ja korjaa julkaistuja kirjoituksia varmuuskopion kanssa mutta ei voi julkaista itse, ja sen esittely on lohiai.wordpress.com-sivuston Projektit-osiossa (projekti 14)."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/11/vaihe-10-wordpress-ai-v2.jpg",
+        "local": "ads/2026-12-16-blogger-mcp/source.jpg",
+        "alt": "Silmälasipäinen mies istuu kannettavan ääressä iltavalossa, näytöllä aikajana, ja tietopilvi leijuu hänen vieressään."
+      },
+      "creative": {
+        "kicker": "Projekti 14 · LohiAI",
+        "headline": "Tekoäly luonnostelee, ihminen julkaisee",
+        "sub": "Varmuuskopio ennen jokaista muutosta.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Blogger MCP -liitäntä antaa Claude-tekoälyn lukea blogia ja kirjoittaa luonnoksia, mutta julkaisun tekee aina ihminen. ✍️\n\nLohiAI rakensi liitännän Clauden kanssa Taimenmies-blogille. Se hakee ja lukee kirjoituksia, tekee uusista luonnoksia ja tallentaa vanhan version varmuuskopioksi ennen jokaista korjausta. Julkaisutoimintoa siinä ei ole lainkaan.\n\nLue, miten oma liitäntä tehtiin, LohiAI-sivustolta. 👇",
+        "headline": "Blogger MCP -liitäntä: ei julkaise itse",
+        "description": "Projekti 14 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/blogger-mcp-liitanta/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-16-blogger-mcp-feed"
+      },
+      "instagram": {
+        "caption": "Blogger MCP -liitäntä: tekoäly lukee, luonnostelee ja korjaa blogia, julkaisunapin painaa ihminen ✍️\n\nJokaisesta julkaistun kirjoituksen muutoksesta jää vanha versio talteen 90 päiväksi, ja sen voi palauttaa yhdellä pyynnöllä.\n\nLue koko projekti LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "mcp",
+          "blogger",
+          "tekoäly",
+          "claude",
+          "bloggaaminen"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/blogger-mcp-liitanta/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-16-blogger-mcp-feed"
+      },
+      "story": {
+        "headline": "Voiko tekoälyyn luottaa blogin kanssa?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/blogger-mcp-liitanta/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-16-blogger-mcp-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-16-blogger-mcp/facebook-1200x628.png",
+        "instagram": "ads/2026-12-16-blogger-mcp/instagram-1080x1350.png",
+        "story": "ads/2026-12-16-blogger-mcp/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (tehty Clauden kanssa Taimenmies-blogille, lukee ja hakee kirjoituksia, uudet luonnoksiksi, varmuuskopio ennen muutosta, säilyy 90 päivää, palautus yhdellä pyynnöllä, ei julkaisutoimintoa, valmistui 13.12.2026) löytyvät Blogger MCP -liitäntä -sivulta; ei 'paras'- tai takuuväitteitä"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Tekoäly- ja bloggausaihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Kuva on tehty Google AI:lla (WordPressin kuvatieto 'Made with Google AI'); merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Blogger, Claude ja MCP mainitaan kuvailevasti käytettyinä palveluina ja standardina; ei kumppanuusvihjeitä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa liitäntää, ei lukijaa; storyn kysymys koskee tekoälyn luotettavuutta blogityössä (sivun oma otsikko)"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Blogger MCP -liitäntä -sivu kertoo liitännän toiminnot ja turvaverkot; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 39 merkkiä; ensimmäinen virke 118 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Blogger MCP -liitäntä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-kilpailijavertailu",
       "created_at": "2026-12-13T06:51:58+02:00",
       "topic": "Kilpailijavertailu: LohiAI:n ja Clauden tekemä verkkosivu, joka vertailee toimialan kilpailijoiden tarjontaa, hinnoittelua ja vahvuuksia, ja Sherlock-agentti, joka seuraa muutoksia",
