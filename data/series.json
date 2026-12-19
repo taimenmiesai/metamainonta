@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-19-brandinhaistelija",
+      "created_at": "2026-12-19T06:55:00+02:00",
+      "topic": "Brändinhaistelija Toni: LohiAI:n ja Clauden tekoälyagentti, joka tutkii brändin maineen, arvostelut, julkisen kuvan, kilpailijat, hakutulokset ja brändi-ilmeen ja kokoaa niistä lyhyen raportin",
+      "source": {
+        "title": "Brändinhaistelija Toni",
+        "url": "https://lohiai.wordpress.com/projektit/brandinhaistelija/",
+        "wp_page_id": 299,
+        "section": "Brändinhaistelija Toni (projekti 15, julkaistu 18.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Brändinhaistelija Toni tutkii, millaisena brändi oikeasti näkyy ulospäin, ja kokoaa havainnot lyhyeksi raportiksi lähteineen.",
+      "seo": {
+        "focus_keyword": "brändianalyysi tekoälyllä",
+        "secondary": [
+          "brändinhaistelija",
+          "brändin maine",
+          "kilpailijavertailu",
+          "tekoälyagentti",
+          "LohiAI"
+        ],
+        "ai_summary": "Brändinhaistelija Toni on LohiAI:n ja Claude-tekoälyn tekemä tekoälyagentti, joka tutkii brändin medianäkyvyyden, arvostelut, julkisen kuvan, kilpailijat, hakutulokset ja brändi-ilmeen ja kokoaa niistä lyhyen raportin, ja projekti 15 esitellään 18.12.2026 julkaistulla sivulla lohiai.wordpress.com-sivuston Projektit-osiossa."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/toni-brandinhaistelija.webp",
+        "local": "ads/2026-12-19-brandinhaistelija/source.jpg",
+        "alt": "Kuvitus: partainen hahmo vihreässä lippiksessä esittelee kansio kädessä, ja brändinhaistelija Toni tutkii suurennuslasilla brändin värejä, logomuotoja, tähtiarvosteluja, tunteita ja mainetta avoimen brändikirjan yllä."
+      },
+      "creative": {
+        "kicker": "Projekti 15 · LohiAI",
+        "headline": "Brändin koko kuva, ei vain brändikirja",
+        "sub": "Maine, arvostelut, kilpailijat ja ilme.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Brändianalyysi tekoälyllä: LohiAI:n Toni-agentti selvittää, millaisena brändi oikeasti näkyy ulospäin. 🔍\n\nBrändikirja kertoo, millainen brändin pitäisi olla. Toni käy läpi medianäkyvyyden, arvostelut, hakutulokset, kilpailijat ja brändi-ilmeen ja kokoaa niistä lyhyen raportin: vahvuudet ja heikkoudet, toistuvat teemat lähteineen ja suositukset jatkoon. Toni on LohiAI:n omassa käytössä.\n\nLue LohiAI-sivustolta, miten Toni työskentelee. 👇",
+        "headline": "Brändianalyysi tekoälyllä: Toni-agentti",
+        "description": "Projekti 15 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/brandinhaistelija/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-19-brandinhaistelija-feed"
+      },
+      "instagram": {
+        "caption": "Brändianalyysi tekoälyllä: Toni-agentti haistelee brändin maineen, arvostelut, kilpailijat ja ilmeen 🔍\n\nBrändikirja kertoo, millainen brändin pitäisi olla. Toni selvittää, millaisena se oikeasti näkyy, ja kokoaa havainnot lyhyeksi raportiksi lähteineen.\n\nLue koko projekti LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "brändi",
+          "brändianalyysi",
+          "tekoäly",
+          "claude",
+          "markkinointi"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/brandinhaistelija/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-19-brandinhaistelija-feed"
+      },
+      "story": {
+        "headline": "Miltä brändi näyttää ulospäin?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/brandinhaistelija/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-19-brandinhaistelija-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-19-brandinhaistelija/facebook-1200x628.png",
+        "instagram": "ads/2026-12-19-brandinhaistelija/instagram-1080x1350.png",
+        "story": "ads/2026-12-19-brandinhaistelija/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (tekoälyagentti, tutkii medianäkyvyyden, arvostelut, hakutulokset, kilpailijat ja brändi-ilmeen, lyhyt raportti: vahvuudet ja heikkoudet, teemat lähteineen, suositukset, omassa käytössä, projekti 15) löytyvät Brändinhaistelija Toni -sivulta; ei 'paras'- tai takuuväitteitä, eikä vihjata, että palvelu olisi ostettavissa"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Brändi- ja tekoälyaihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit ja henkilönimet vain kuvailevasti",
+          "ok": true,
+          "note": "Claude mainitaan kuvailevasti hashtagissa; lähdesivun inspiraationa mainittua oikeaa henkilöä ei nimetä mainoksessa, jotta ei synny vaikutelmaa suosittelusta"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa agenttia; storyn kysymys koskee brändiä yleisesti, ei lukijaa ('brändisi' vältetty)"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Brändinhaistelija Toni -sivu kertoo työnkulun, tutkimuskohteet ja raportin sisällön; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 39 merkkiä; ensimmäinen virke 104 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Brändianalyysi tekoälyllä' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-blogger-mcp",
       "created_at": "2026-12-16T06:51:51+02:00",
       "topic": "Blogger MCP -liitäntä: LohiAI:n Clauden kanssa rakentama oma liitäntä, jonka kautta tekoäly lukee Taimenmies-blogia, kirjoittaa luonnoksia ja korjaa julkaistuja kirjoituksia varmuuskopion kanssa, mutta ei julkaise itse",
