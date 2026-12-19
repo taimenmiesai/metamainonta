@@ -77,7 +77,11 @@
         "instagram": "ads/2026-12-19-brandinhaistelija/instagram-1080x1350.png",
         "story": "ads/2026-12-19-brandinhaistelija/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1B4DAn7f27Fsa96WYEx5ZZiNo9YDHKsKT/view",
+        "instagram": "https://drive.google.com/file/d/11ORH9kPLHPKt6LnaqzUjoJhgirCVZtPu/view",
+        "story": "https://drive.google.com/file/d/1ip0yrQdirrgaJ-1edVgaun9nkOXPlbCC/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
