@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-25-tarjouslaskenta",
+      "created_at": "2026-12-25T07:10:05+02:00",
+      "topic": "Tarjouslaskenta: LohiAI:n kilpailijavertailun uusi osa, jolla tuotelistasta tehdään asiakkaalle valmis PDF-tarjous",
+      "source": {
+        "title": "Kilpailijavertailu · Tarjouslaskenta",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/#tarjouslaskenta",
+        "wp_page_id": 201,
+        "section": "Tarjouslaskenta (projekti 02, aikajanan vaihe 32, julkaistu 23.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Tarjouslaskennalla tuotelistasta syntyy asiakkaalle valmis PDF-tarjous samassa työkalussa, jossa hintoja seurataan.",
+      "seo": {
+        "focus_keyword": "tarjouslaskenta",
+        "secondary": [
+          "tarjouslaskenta verkkokauppa",
+          "tarjouspohja",
+          "tarjouksen tekeminen",
+          "PDF-tarjous",
+          "LohiAI"
+        ],
+        "ai_summary": "Tarjouslaskenta on LohiAI:n ja Claude-tekoälyn tekemän kilpailijavertailun osa, jolla tuotelistasta tehdään asiakkaalle valmis PDF-tarjous kaupasta haetuilla hinnoilla, ja se lisättiin 23.12.2026 lohiai.wordpress.com-sivuston aikajanalle vaiheena 32."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/vaihe-32-tarjouslaskenta.jpg",
+        "local": "ads/2026-12-25-tarjouslaskenta/source.jpg",
+        "alt": "Kuvitus: partainen hahmo vihreässä lippiksessä esittelee tarjousta, jossa on tuoterivejä, loppusumma ja allekirjoitus; vieressä alennusmerkki, laskin ja tietopilvi."
+      },
+      "creative": {
+        "kicker": "Projekti 02 · LohiAI",
+        "headline": "Tuotelistasta valmis tarjous",
+        "sub": "PDF suoraan asiakkaalle.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Tarjouslaskenta hintaseurannan rinnalla: LohiAI:n työkalu tekee tuotelistasta asiakkaalle valmiin PDF-tarjouksen. 🧾\n\nTuotteet lisätään haulla, Excelistä kopioituna EAN-listana tai omana rivinä, ja hinnat haetaan kaupasta. Toistuvan tarjouksen voi tallentaa pohjaksi, ja kuluttajille ja yrityksille on omat vakioehdot. Kilpailijoiden hinnat eivät näy asiakkaalle. Työkalu on LohiAI:n omassa käytössä.\n\nLue LohiAI-sivustolta, miten tarjous syntyy. 👇",
+        "headline": "Tarjouslaskenta: tuotelistasta PDF:ksi",
+        "description": "Projekti 02 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-tarjouslaskenta-feed#tarjouslaskenta"
+      },
+      "instagram": {
+        "caption": "Tarjouslaskenta samassa työkalussa, jossa hintoja seurataan: tuotelistasta syntyy valmis PDF-tarjous 🧾\n\nJokainen tarjous saa numeron ja tilan: annettu, hyväksytty tai hylätty. Annettu tarjous lukitaan, ja muutokset tehdään uuteen versioon. Työkalu on LohiAI:n omassa käytössä.\n\nLue koko projekti LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "tarjouslaskenta",
+          "verkkokauppa",
+          "tekoäly",
+          "myynti",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-tarjouslaskenta-feed#tarjouslaskenta"
+      },
+      "story": {
+        "headline": "Miten tarjous syntyy tuotelistasta?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/kilpailijavertailu/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-tarjouslaskenta-story#tarjouslaskenta"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-25-tarjouslaskenta/facebook-1200x628.png",
+        "instagram": "ads/2026-12-25-tarjouslaskenta/instagram-1080x1350.png",
+        "story": "ads/2026-12-25-tarjouslaskenta/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Väitteet (haku, EAN-lista ja oma rivi, hinnat kaupasta, pohjat, vakioehdot, PDF, numero ja tila, lukitus ja versiot, kilpailijoiden hinnat eivät näy) löytyvät Kilpailijavertailu-sivun Tarjouslaskenta-osiosta; ei paremmuus- tai takuuväitteitä, ja työkalun kerrotaan olevan omassa käytössä, joten sitä ei esitetä ostettavana"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainoksessa ei ole hintoja eikä alennuksia; kuvituksen alennusmerkki on osa piirroksen esimerkkitarjousta"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Myynti- ja verkkokauppa-aihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude ja Excel mainitaan kuvailevasti; ei kumppanuutta vihjaavaa tekstiä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa työkalua; storyn kysymys koskee tarjousta, ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Linkki vie suoraan sivun Tarjouslaskenta-osioon; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 38 merkkiä; ensimmäinen virke 115 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Tarjouslaskenta' FB- ja IG-tekstin ensimmäisenä sanana ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-kuvien-hakija",
       "created_at": "2026-12-25T06:55:00+02:00",
       "topic": "Kuvien hakija: LohiAI:n ja Clauden verkkotyökalu, joka hakee verkkokaupan tuotteille kuvat, muokkaa ne yhtenäiseen muotoon ja tuo ne ihmisen hyväksyttäväksi",
