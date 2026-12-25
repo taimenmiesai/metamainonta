@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-25-kuvien-hakija",
+      "created_at": "2026-12-25T06:55:00+02:00",
+      "topic": "Kuvien hakija: LohiAI:n ja Clauden verkkotyökalu, joka hakee verkkokaupan tuotteille kuvat, muokkaa ne yhtenäiseen muotoon ja tuo ne ihmisen hyväksyttäväksi",
+      "source": {
+        "title": "Kuvien hakija",
+        "url": "https://lohiai.wordpress.com/projektit/kuvien-hakija/",
+        "wp_page_id": 457,
+        "section": "Kuvien hakija (projekti 17, aikajanan vaihe 33, julkaistu 24.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Kuvien hakija hakee verkkokaupan tuotekuvat ja muokkaa ne yhtenäiseen muotoon, ja ihminen hyväksyy kuvat ennen käyttöä.",
+      "seo": {
+        "focus_keyword": "tuotekuvat verkkokauppaan",
+        "secondary": [
+          "tuotekuvien muokkaus",
+          "kuvien massamuokkaus",
+          "tuotekuvat tekoälyllä",
+          "kuvien hakija",
+          "LohiAI"
+        ],
+        "ai_summary": "Kuvien hakija on LohiAI:n ja Claude-tekoälyn tekemä verkkotyökalu, joka hakee verkkokaupan tuotteille kuvat, muokkaa ne yhtenäiseen muotoon ja tuo ne ihmisen hyväksyttäväksi, ja projekti 17 esitellään 24.12.2026 julkaistulla sivulla lohiai.wordpress.com-sivuston Projektit-osiossa."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/projekti-kuvien-hakija.jpg",
+        "local": "ads/2026-12-25-kuvien-hakija/source.jpg",
+        "alt": "Kuvitus: partainen hahmo vihreässä lippiksessä vilkuttaa, ja ympärillä lentelee kalastus- ja metsänhoitotuotteita, kuten vapa, viehe, haavi, kirves ja moottorisaha; tietopilvi pitää suurennuslasia."
+      },
+      "creative": {
+        "kicker": "Projekti 17 · LohiAI",
+        "headline": "Tuotekuvat samaan muotoon tekoälyllä",
+        "sub": "Ihminen hyväksyy kuvat ennen käyttöä.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Tuotekuvat verkkokauppaan tekoälyllä: LohiAI:n Kuvien hakija etsii kuvat ja muokkaa ne yhtenäiseen muotoon. 📸\n\nTuotelista tuodaan Excelistä, ja kuvat etsitään valmistajan sivuilta ensisijaisesti EAN-koodilla. Pääkuva käännetään, rajataan ja sovitetaan neliöön valkoiselle taustalle. Haun tulos on aina ehdotus, jonka ihminen hyväksyy tai hylkää. Työkalu on LohiAI:n omassa käytössä.\n\nLue LohiAI-sivustolta, miten Kuvien hakija toimii. 👇",
+        "headline": "Tuotekuvat verkkokauppaan tekoälyllä",
+        "description": "Projekti 17 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kuvien-hakija/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-kuvien-hakija-feed"
+      },
+      "instagram": {
+        "caption": "Tuotekuvat verkkokauppaan tekoälyllä: Kuvien hakija etsii kuvat ja muokkaa ne yhtenäiseen muotoon 📸\n\nViehe asettuu aina samaan kulmaan, nokka oikeaan ylänurkkaan. Monta kuvaa voi muokata kerralla, alkuperäinen kuva säilyy ja ihminen hyväksyy kuvat ennen käyttöä. Työkalu on LohiAI:n omassa käytössä.\n\nLue koko projekti LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "tuotekuvat",
+          "verkkokauppa",
+          "tekoäly",
+          "claude",
+          "kuvankäsittely"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/kuvien-hakija/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-kuvien-hakija-feed"
+      },
+      "story": {
+        "headline": "Miten tuotekuvista tulee yhtenäisiä?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/kuvien-hakija/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-25-kuvien-hakija-story"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-25-kuvien-hakija/facebook-1200x628.png",
+        "instagram": "ads/2026-12-25-kuvien-hakija/instagram-1080x1350.png",
+        "story": "ads/2026-12-25-kuvien-hakija/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Kaikki väitteet (haku Excel-listalla ja EAN-koodilla valmistajan sivuilta, kääntö, rajaus ja neliö valkoisella taustalla, vieheen kulma, massamuokkaus, alkuperäisen säilyminen, ihmisen hyväksyntä, oma käyttö, projekti 17) löytyvät Kuvien hakija -sivulta; ei 'paras'- tai takuuväitteitä, ja teksti kertoo työkalun olevan omassa käytössä, joten sitä ei esitetä ostettavana"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainos ei sisällä hintoja tai alennuksia; lähteen kustannusmaininta jätetty pois"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Verkkokauppa- ja tekoälyaihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude mainitaan kuvailevasti faktalauseessa ja hashtagissa; ei kumppanuutta vihjaavaa tekstiä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa työkalua; storyn kysymys koskee tuotekuvia, ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Kuvien hakija -sivu kertoo haun, käsittelyn ja hyväksynnän vaiheet; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 36 merkkiä; ensimmäinen virke 109 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Tuotekuvat verkkokauppaan' FB- ja IG-tekstin ensimmäisessä virkkeessä ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-brandinhaistelija",
       "created_at": "2026-12-19T06:55:00+02:00",
       "topic": "Brändinhaistelija Toni: LohiAI:n ja Clauden tekoälyagentti, joka tutkii brändin maineen, arvostelut, julkisen kuvan, kilpailijat, hakutulokset ja brändi-ilmeen ja kokoaa niistä lyhyen raportin",
