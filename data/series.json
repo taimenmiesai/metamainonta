@@ -77,7 +77,11 @@
         "instagram": "ads/2026-12-25-kuvien-hakija/instagram-1080x1350.png",
         "story": "ads/2026-12-25-kuvien-hakija/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1fNPB9ty1O2iUqOje2uokPUMcegTwvbqO/view",
+        "instagram": "https://drive.google.com/file/d/1ZqS4628N31GhR1W4j7ZAeHhz7oLdYsnW/view",
+        "story": "https://drive.google.com/file/d/1sOlWduNIP3e0JLlNBrzRQ_aj_Ts8oVPK/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
