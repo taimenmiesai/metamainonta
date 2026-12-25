@@ -77,7 +77,11 @@
         "instagram": "ads/2026-12-25-tarjouslaskenta/instagram-1080x1350.png",
         "story": "ads/2026-12-25-tarjouslaskenta/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1epi9sS6HW1iGL8RgMZf4LpRXruTbX2on/view",
+        "instagram": "https://drive.google.com/file/d/1G0m3mrcvfmk_IDMJy0I8nU2PNOa7k4al/view",
+        "story": "https://drive.google.com/file/d/1k0OYDGmTQs3JLOx8rf3ZrJZLSHUBlwId/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
