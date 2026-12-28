@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2026-12-28-hintahalytykset",
+      "created_at": "2026-12-28T06:52:23+02:00",
+      "topic": "Hintahälytykset: LohiAI:n kilpailijavertailun ominaisuus, joka ilmoittaa, kun seuratun tuotteen hinta muuttuu yli oman rajan",
+      "source": {
+        "title": "Tekoälyn oppimisen aikajana · Hintahälytykset",
+        "url": "https://lohiai.wordpress.com/#vaihe-31",
+        "wp_page_id": 6,
+        "section": "Hintahälytykset (projekti 02, aikajanan vaihe 31, julkaistu 23.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Hintahälytys ilmoittaa, kun seuratun tuotteen hinta muuttuu yli itse asetetun rajan.",
+      "seo": {
+        "focus_keyword": "hintahälytys",
+        "secondary": [
+          "hintaseuranta",
+          "kilpailijoiden hintaseuranta",
+          "hintavertailu verkkokauppa",
+          "kilpailijavertailu",
+          "LohiAI"
+        ],
+        "ai_summary": "Hintahälytys on LohiAI:n ja Claude-tekoälyn tekemän kilpailijavertailun ominaisuus, joka ilmoittaa, kun seuratun tuotteen hinta muuttuu yli prosentteina tai euroina asetetun rajan, ja se lisättiin 23.12.2026 lohiai.wordpress.com-sivuston aikajanalle vaiheena 31."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/vaihe-31-hintahalytykset.jpg",
+        "local": "ads/2026-12-28-hintahalytykset/source.jpg",
+        "alt": "Kuvitus: partainen hahmo vihreässä lippiksessä pitää hintalappua, vieressä soiva kello, hintakaavio jonka viiva laskee rajan alle, ja ilmoitus vihreällä rastilla."
+      },
+      "creative": {
+        "kicker": "Projekti 02 · LohiAI",
+        "headline": "Hintahälytys omalla rajalla",
+        "sub": "Prosentteina tai euroina.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Hintahälytys ilmoittaa, kun seuratun tuotteen hinta muuttuu yli itse asetetun rajan. 🔔\n\nLohiAI:n kilpailijavertailussa hälytykseen valitaan tuotteet, kaupat, hinnan suunta ja raja prosentteina tai euroina. Ilmoitus näkyy omissa näkymissä ja etusivulla, kunnes sen merkitsee nähdyksi. Taulukoita ei tarvitse käydä läpi rivi riviltä. Työkalu on LohiAI:n omassa käytössä.\n\nLue LohiAI-sivustolta, miten hälytys toimii. 👇",
+        "headline": "Hintahälytys kilpailijoiden hinnoista",
+        "description": "Projekti 02 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-28-hintahalytykset-feed#vaihe-31"
+      },
+      "instagram": {
+        "caption": "Hintahälytys kertoo, kun seuratun tuotteen hinta muuttuu yli oman rajan 🔔\n\nNäin se etenee:\n1. Valitaan tuotteet, kaupat ja raja.\n2. Uusia hintoja verrataan rajaan.\n3. Ilmoitus näkyy, kunnes se merkitään nähdyksi.\n\nOminaisuus on osa LohiAI:n ja Clauden tekemää kilpailijavertailua, joka on LohiAI:n omassa käytössä.\n\nLue lisää LohiAI-sivuston aikajanalta, linkki yllä.",
+        "hashtags": [
+          "hintahälytys",
+          "hintaseuranta",
+          "verkkokauppa",
+          "tekoäly",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-28-hintahalytykset-feed#vaihe-31"
+      },
+      "story": {
+        "headline": "Miten hintahälytys toimii?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2026-12-28-hintahalytykset-story#vaihe-31"
+      },
+      "assets": {
+        "facebook": "ads/2026-12-28-hintahalytykset/facebook-1200x628.png",
+        "instagram": "ads/2026-12-28-hintahalytykset/instagram-1080x1350.png",
+        "story": "ads/2026-12-28-hintahalytykset/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Väitteet (tuotteet, kaupat, suunta ja raja, ilmoituksen näkyminen, rivi riviltä) löytyvät aikajanan vaiheesta 31 ja Kilpailijavertailu-sivulta; ei paremmuus- tai takuuväitteitä, ja työkalun kerrotaan olevan omassa käytössä, joten sitä ei esitetä ostettavana"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainoksessa ei ole tuotteiden hintoja eikä alennuksia; hinta-aihe koskee työkalun toimintaa ja kuvituksen hintalappu on osa piirrosta"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Hintaseuranta- ja verkkokauppa-aihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude mainitaan kuvailevasti tekovälineenä; kilpailijoita tai kauppoja ei nimetä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa työkalua; storyn kysymys koskee hintahälytystä, ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Linkki vie suoraan aikajanan vaiheeseen 31 Hintahälytykset; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 37 merkkiä; ensimmäinen kappale 86 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Hintahälytys' FB- ja IG-tekstin ensimmäisenä sanana ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-tarjouslaskenta",
       "created_at": "2026-12-25T07:10:05+02:00",
       "topic": "Tarjouslaskenta: LohiAI:n kilpailijavertailun uusi osa, jolla tuotelistasta tehdään asiakkaalle valmis PDF-tarjous",
