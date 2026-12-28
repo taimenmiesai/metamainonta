@@ -77,7 +77,11 @@
         "instagram": "ads/2026-12-28-hintahalytykset/instagram-1080x1350.png",
         "story": "ads/2026-12-28-hintahalytykset/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1pYG2naZjvJ9AmK2-1LiqyyOou_7QuLag/view",
+        "instagram": "https://drive.google.com/file/d/1NKd3mBB3MRRlfNobHfLO-vpi5D5Vn8Ty/view",
+        "story": "https://drive.google.com/file/d/1o0vj0pN57VL_aiQ9X6yzzRz8h0YGcTC8/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
