@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2027-01-01-omat-nakymat",
+      "created_at": "2027-01-01T18:02:27+02:00",
+      "topic": "Omat tunnukset ja omat näkymät: LohiAI:n kilpailijavertailussa jokainen käyttäjä kokoaa oman hintanäkymänsä",
+      "source": {
+        "title": "Tekoälyn oppimisen aikajana · Omat tunnukset ja omat näkymät",
+        "url": "https://lohiai.wordpress.com/#vaihe-30",
+        "wp_page_id": 6,
+        "section": "Omat tunnukset ja omat näkymät (projekti 02, aikajanan vaihe 30, julkaistu 23.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Hintaseurannassa jokainen käyttäjä kokoaa oman näkymän niistä tuotteista ja kilpailijoista, joita hän seuraa.",
+      "seo": {
+        "focus_keyword": "hintaseuranta",
+        "secondary": [
+          "kilpailijoiden hintaseuranta",
+          "hintaseuranta verkkokauppa",
+          "hintaseuranta Excel",
+          "kilpailijavertailu",
+          "LohiAI"
+        ],
+        "ai_summary": "LohiAI:n ja Claude-tekoälyn tekemässä kilpailijavertailussa jokainen käyttäjä kirjautuu omalla tunnuksella ja kokoaa hintaseurantaan oman näkymän valitsemistaan tuotteista, kilpailijoista ja sarakkeista; ominaisuus lisättiin 23.12.2026 lohiai.wordpress.com-sivuston aikajanalle vaiheena 30."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/vaihe-30-omat-tunnukset-ja-nakymat.jpg",
+        "local": "ads/2027-01-01-omat-nakymat/source.jpg",
+        "alt": "Kuvitus: partainen hahmo vihreässä lippiksessä vilkuttaa näytön vieressä, jossa on oma hintataulukko; ympärillä avattu lukko, avain ja hymyilevä tietopilvi."
+      },
+      "creative": {
+        "kicker": "Projekti 02 · LohiAI",
+        "headline": "Hintaseuranta omassa näkymässä",
+        "sub": "Tuotteet itse valiten.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Hintaseuranta toimii omassa näkymässä, johon valitaan itse tuotteet, kilpailijat ja sarakkeet. 📊\n\nLohiAI:n kilpailijavertailuun kirjaudutaan omalla tunnuksella. Näkymän hinnat päivittyvät yhdellä napilla, ja taulukon voi viedä Exceliin. Näkymä näkyy vain tekijälleen, ellei sitä jaa muille. Työkalu on LohiAI:n omassa käytössä.\n\nLue LohiAI-sivustolta, miten omat näkymät rakentuivat. 👇",
+        "headline": "Hintaseuranta omassa näkymässä",
+        "description": "Projekti 02 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-omat-nakymat-feed#vaihe-30"
+      },
+      "instagram": {
+        "caption": "Hintaseuranta omassa näkymässä: mukana ovat juuri ne tuotteet ja kilpailijat, joita seurataan 📊\n\nNäin se etenee:\n1. Kirjaudutaan omalla tunnuksella.\n2. Valitaan tuotteet, kilpailijat ja sarakkeet.\n3. Päivitetään hinnat yhdellä napilla ja viedään taulukko Exceliin.\n\nOminaisuus on osa LohiAI:n ja Clauden tekemää kilpailijavertailua, joka on LohiAI:n omassa käytössä.\n\nLue lisää LohiAI-sivuston aikajanalta, linkki yllä.",
+        "hashtags": [
+          "hintaseuranta",
+          "kilpailijavertailu",
+          "verkkokauppa",
+          "tekoäly",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-omat-nakymat-feed#vaihe-30"
+      },
+      "story": {
+        "headline": "Miten oma hintanäkymä syntyy?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-omat-nakymat-story#vaihe-30"
+      },
+      "assets": {
+        "facebook": "ads/2027-01-01-omat-nakymat/facebook-1200x628.png",
+        "instagram": "ads/2027-01-01-omat-nakymat/instagram-1080x1350.png",
+        "story": "ads/2027-01-01-omat-nakymat/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Väitteet (oma tunnus, tuotteet, kilpailijat ja sarakkeet, päivitys yhdellä napilla, Excel-vienti, näkyvyys vain tekijälle) löytyvät aikajanan vaiheesta 30 ja Kilpailijavertailu-sivulta; ei paremmuus- tai takuuväitteitä, ja työkalun kerrotaan olevan omassa käytössä, joten sitä ei esitetä ostettavana"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainoksessa ei ole tuotteiden hintoja eikä alennuksia; hinta-aihe koskee työkalun toimintaa ja kuvituksen hintataulukko on osa piirrosta"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Hintaseuranta- ja verkkokauppa-aihe aikuisille; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Claude ja Excel mainitaan kuvailevasti; kilpailijoita tai kauppoja ei nimetä"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa työkalua; storyn kysymys koskee hintanäkymää, ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Ohjaus tapahtuu Metan omalla Lue lisää -painikkeella; kuvassa ei painikkeita"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Linkki vie suoraan aikajanan vaiheeseen 30 Omat tunnukset ja omat näkymät; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 30 merkkiä; ensimmäinen kappale 96 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Hintaseuranta' FB- ja IG-tekstin ensimmäisenä sanana ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-hintahalytykset",
       "created_at": "2026-12-28T06:52:23+02:00",
       "topic": "Hintahälytykset: LohiAI:n kilpailijavertailun ominaisuus, joka ilmoittaa, kun seuratun tuotteen hinta muuttuu yli oman rajan",
