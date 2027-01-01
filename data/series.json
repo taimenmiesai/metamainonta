@@ -78,7 +78,11 @@
         "instagram": "ads/2027-01-01-sahkopostikirjepohjat/instagram-1080x1350.png",
         "story": "ads/2027-01-01-sahkopostikirjepohjat/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1S6aasyJovMZsXbyDzRQKzu2yoPVEg3k9/view",
+        "instagram": "https://drive.google.com/file/d/1WTJqOsN-NNUQwAHjSLNcS2Uq8SgBf68g/view",
+        "story": "https://drive.google.com/file/d/1dAM7zJILfrfNSDL2NnmLulFDXhy8J4VF/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
