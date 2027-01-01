@@ -15,6 +15,7 @@ Ajastettu tehtävä tekee joka kolmas päivä klo 6.51 (Suomen aikaa) yhden uude
    - Kaikki linkit `https://lohiai.wordpress.com/...` + UTM:
      `utm_source=facebook|instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=<id>-feed|story`.
 4. **Kuva.** Käytä aiheen omaa WordPress-kuvaa (media-kirjasto), `image.local = ads/<id>/source.jpg`.
+   Jos pääkohde jää FB-kuvassa tumman reunan alle, siirrä kuvaa kentällä `image.fb_position` (esim. `"12% 50%"`; pienempi x siirtää kuvaa oikealle).
 5. **Aikaleima.** `id = YYYY-MM-DD-aihe`, `created_at` ajohetki Suomen ajassa (ISO, `+02:00`/`+03:00`).
 6. **Push mainiin.** Lisää sarja `data/series.json`-tiedoston `series`-listaan ja pushaa. GitHub Actions
    lataa kuvat, renderöi PNG:t ja julkaisee sivun.

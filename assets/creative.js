@@ -2,12 +2,12 @@
 (function (g) {
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function imgSrc(s, base) { return (s.image.local && s.image._localOk !== false) ? base + s.image.local : s.image.url; }
-  function img(s, base) {
-    return `<img class="cr-img" src="${esc(imgSrc(s, base))}" data-fallback="${esc(s.image.url)}" alt="${esc(s.image.alt)}" onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback">`;
+  function img(s, base, pos) {
+    return `<img class="cr-img"${pos ? ` style="object-position:${esc(pos)}"` : ''} src="${esc(imgSrc(s, base))}" data-fallback="${esc(s.image.url)}" alt="${esc(s.image.alt)}" onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback">`;
   }
   function creative(s, format, brand, base = '') {
     const c = s.creative, b = esc(brand.name);
-    if (format === 'facebook') return `<div class="cr cr-fb"><div class="cr-media">${img(s, base)}</div><div class="cr-shade"></div>
+    if (format === 'facebook') return `<div class="cr cr-fb"><div class="cr-media">${img(s, base, s.image.fb_position)}</div><div class="cr-shade"></div>
       <div class="cr-copy"><span class="cr-kicker">${esc(c.kicker)}</span><h1 class="cr-head">${esc(c.headline)}</h1>
       <p class="cr-sub">${esc(c.sub)}</p><div class="cr-brand"><i></i>${b}</div></div></div>`;
     if (format === 'instagram') return `<div class="cr cr-ig"><div class="cr-media">${img(s, base)}</div>
