@@ -12,6 +12,167 @@
   },
   "series": [
     {
+      "id": "2027-01-01-sahkopostikirjepohjat",
+      "created_at": "2027-01-01T18:03:19+02:00",
+      "topic": "Sähköpostikirjepohjat: sama HTML-uutiskirje Custobariin, Brevoon ja Bloomreachiin",
+      "source": {
+        "title": "Sähköpostikirjepohjat",
+        "url": "https://lohiai.wordpress.com/projektit/sahkopostikirjepohjat/",
+        "wp_page_id": 320,
+        "section": "Sähköpostikirjepohjat (projekti 16, aikajanan vaihe 26, julkaistu 20.12.2026)"
+      },
+      "objective": "OUTCOME_TRAFFIC",
+      "key_message": "Sama uutiskirjepohja on sovitettu kolmeen markkinointityökaluun, ja vain alustan omat koodit vaihtuvat.",
+      "seo": {
+        "focus_keyword": "uutiskirjepohja",
+        "secondary": [
+          "sähköpostikirjepohja",
+          "HTML-uutiskirje",
+          "uutiskirjeen pohja",
+          "markkinoinnin automaatio",
+          "LohiAI"
+        ],
+        "ai_summary": "Sähköpostikirjepohjat on LohiAI:n ja Claude-tekoälyn 20.12.2026 lohiai.wordpress.com-sivustolla julkaisema projekti, jossa sama 16 moduulin HTML-uutiskirjepohja on sovitettu Custobariin, Brevoon ja Bloomreachiin niin, että vain personointi, selainlinkki ja peruutuslinkki vaihtuvat."
+      },
+      "image": {
+        "url": "https://lohiai.wordpress.com/wp-content/uploads/2026/12/vaihe-20-viikkokirje.jpg",
+        "local": "ads/2027-01-01-sahkopostikirjepohjat/source.jpg",
+        "alt": "Piirretty uutiskirje, kirjekuori ja viikkokalenteri, vieressä parrakas hahmo vihreässä lippiksessä"
+      },
+      "creative": {
+        "kicker": "Projekti 16 · LohiAI",
+        "headline": "Yksi uutiskirje, kolme työkalua",
+        "sub": "Sama sisältö ja ilme.",
+        "cta": "Lue lisää"
+      },
+      "facebook": {
+        "primary_text": "Uutiskirjepohja tehtiin kerran ja sovitettiin kolmeen työkaluun: Custobariin, Brevoon ja Bloomreachiin. ✉️\n\nRakenne, tekstit, kuvat ja linkit ovat kaikissa pohjissa samat. Vain personointi, selainlinkki ja peruutuslinkki vaihtuvat alustan mukaan. Kirje koostuu 16 moduulista, ja sivulla sen näkee sekä työpöydällä että puhelimessa. Mallikirje on LohiAI:n ja Clauden harjoitustyö.\n\nLue LohiAI-sivustolta, miten pohja on rakennettu ja mitä laki vaatii uutiskirjeeltä. 👇",
+        "headline": "Uutiskirjepohja kolmeen työkaluun",
+        "description": "Projekti 16 · LohiAI",
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/sahkopostikirjepohjat/?utm_source=facebook&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-sahkopostikirjepohjat-feed"
+      },
+      "instagram": {
+        "caption": "Uutiskirjepohja, joka on sovitettu kolmeen markkinointityökaluun ✉️\n\nMikä pysyy samana:\n• rakenne ja 16 moduulia\n• tekstit, kuvat ja linkit\n\nMikä vaihtuu alustan mukaan:\n• personointi\n• selainlinkki\n• peruutuslinkki\n\nTyökalut ovat Custobar, Brevo ja Bloomreach. Mallikirje on LohiAI:n ja Clauden harjoitustyö.\n\nKatso mallikirje ja lue opit LohiAI-sivustolta, linkki yllä.",
+        "hashtags": [
+          "uutiskirje",
+          "sähköpostimarkkinointi",
+          "markkinoinninautomaatio",
+          "tekoäly",
+          "claude"
+        ],
+        "cta": "LEARN_MORE",
+        "url": "https://lohiai.wordpress.com/projektit/sahkopostikirjepohjat/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-sahkopostikirjepohjat-feed"
+      },
+      "story": {
+        "headline": "Miten sama kirje sopii kolmeen työkaluun?",
+        "sub": "Vastaus uusimmassa julkaisussa.",
+        "teaser": "Uusi julkaisu",
+        "cta_hint": "Lue lisää",
+        "points_to": "instagram",
+        "url": "https://lohiai.wordpress.com/projektit/sahkopostikirjepohjat/?utm_source=instagram&utm_medium=paid_social&utm_campaign=metamainonta&utm_content=2027-01-01-sahkopostikirjepohjat-story"
+      },
+      "assets": {
+        "facebook": "ads/2027-01-01-sahkopostikirjepohjat/facebook-1200x628.png",
+        "instagram": "ads/2027-01-01-sahkopostikirjepohjat/instagram-1080x1350.png",
+        "story": "ads/2027-01-01-sahkopostikirjepohjat/story-1080x1920.png"
+      },
+      "drive": {},
+      "ai_generated_image": true,
+      "compliance": [
+        {
+          "area": "Laki",
+          "check": "Mainos tunnistettavissa mainokseksi ja mainostaja näkyy",
+          "ok": true,
+          "note": "Sponsoroitu-merkintä ja LohiAI nimettynä (KSL 2:4)"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei harhaanjohtavia väitteitä",
+          "ok": true,
+          "note": "Väitteet (kolme työkalua, 16 moduulia, mikä pysyy ja mikä vaihtuu, työpöytä ja puhelin) löytyvät Sähköpostikirjepohjat-sivulta; ei paremmuus- tai tulosväitteitä, ja mallikirjeen kerrotaan olevan harjoitustyö"
+        },
+        {
+          "area": "Laki",
+          "check": "Hintaväitteet",
+          "ok": true,
+          "note": "Mainoksessa ei ole hintoja eikä alennuksia; mallikirjeen tuotehintoja ei näytetä"
+        },
+        {
+          "area": "Laki",
+          "check": "Ei alaikäisiin kohdistettua markkinointia tai kiellettyjä tuoteryhmiä",
+          "ok": true,
+          "note": "Sähköpostimarkkinoinnin ammattiaihe; ei kiellettyjä tuoteryhmiä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tekoälyllä tehty kuva kerrotaan",
+          "ok": true,
+          "note": "Sivuston mukaan kuvat on tehty tekoälyllä; merkintä 'Tekoälyllä tehty kuva' mainoksen yhteydessä"
+        },
+        {
+          "area": "Laki",
+          "check": "Tavaramerkit vain kuvailevasti",
+          "ok": true,
+          "note": "Custobar, Brevo, Bloomreach ja Claude mainitaan vain työkaluina tekstissä, ei kuvassa; ei logoja eikä vihjausta kumppanuudesta"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei henkilökohtaisiin ominaisuuksiin viittaavaa tekstiä",
+          "ok": true,
+          "note": "Teksti kuvaa kirjepohjaa; storyn kysymys koskee kirjettä, ei lukijaa"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei toimimattomia painikkeita kuvassa",
+          "ok": true,
+          "note": "Kuvana sivuston piirroskuvitus mallikirjeen kuvakaappauksen sijaan, koska kaappauksessa näkyy kirjeen navigaatio ja tekstiä; ohjaus Metan omalla Lue lisää -painikkeella"
+        },
+        {
+          "area": "Meta",
+          "check": "Ei sensaatiohakuisuutta tai ennen–jälkeen-väitteitä",
+          "ok": true,
+          "note": "Asiallinen projektiesittely"
+        },
+        {
+          "area": "Meta",
+          "check": "Kuvan teksti vähäinen ja luettava",
+          "ok": true,
+          "note": "Otsikko + yksi lause, kontrasti tarkistettu renderöinnistä"
+        },
+        {
+          "area": "Meta",
+          "check": "Kohdesivu vastaa mainosta",
+          "ok": true,
+          "note": "Linkki vie Sähköpostikirjepohjat-sivulle, jossa mallikirje, alustavertailu ja lain vaatimukset ovat; erityiskategoriat tyhjät"
+        },
+        {
+          "area": "Meta",
+          "check": "FB-otsikko ≤ ~40 merkkiä ja tärkein asia 125 merkissä",
+          "ok": true,
+          "note": "FB-otsikko 33 merkkiä; ensimmäinen kappale 106 merkkiä"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Hakusana tekstin alussa",
+          "ok": true,
+          "note": "'Uutiskirjepohja' FB- ja IG-tekstin ensimmäisenä sanana ja FB-otsikossa"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Faktalause tekoälyhakuja varten",
+          "ok": true,
+          "note": "Kuka, mitä, milloin, missä yhdessä virkkeessä (seo.ai_summary)"
+        },
+        {
+          "area": "Haku ja AI",
+          "check": "Kuvalla alt-teksti ja hashtagit 4–6",
+          "ok": true,
+          "note": "WordPressin alt-teksti käytössä; 5 aiheeseen liittyvää hashtagia"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-omat-nakymat",
       "created_at": "2027-01-01T18:02:27+02:00",
       "topic": "Omat tunnukset ja omat näkymät: LohiAI:n kilpailijavertailussa jokainen käyttäjä kokoaa oman hintanäkymänsä",
