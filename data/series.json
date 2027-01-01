@@ -239,7 +239,11 @@
         "instagram": "ads/2027-01-01-omat-nakymat/instagram-1080x1350.png",
         "story": "ads/2027-01-01-omat-nakymat/story-1080x1920.png"
       },
-      "drive": {},
+      "drive": {
+        "facebook": "https://drive.google.com/file/d/1UhoLxOoLzoommhHeUU9MEZ0-yQE0okRi/view",
+        "instagram": "https://drive.google.com/file/d/1ZDveZ6nYOFikWgpVBtiMk4oPuC-10Nmq/view",
+        "story": "https://drive.google.com/file/d/18g0cqt9HYPEGFLsZKrwCyo_8baoNNA-H/view"
+      },
       "ai_generated_image": true,
       "compliance": [
         {
